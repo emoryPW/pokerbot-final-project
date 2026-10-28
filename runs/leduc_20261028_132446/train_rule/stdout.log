@@ -1,0 +1,28 @@
+[INIT] dir=runs/leduc_20261028_132446/train_rule game=leduc opponent=rule device=cpu
+[TRAIN][ep=1000] eps=0.100 avg_r=-0.6370 buffer=1854 updates=0 loss=None q_mean=None f/c/r=0.04/0.11/0.85 hands/s=7099
+[TRAIN][ep=2000] eps=0.100 avg_r=-0.8700 buffer=3719 updates=0 loss=None q_mean=None f/c/r=0.05/0.12/0.84 hands/s=7167
+[TRAIN][ep=3000] eps=0.100 avg_r=-1.0780 buffer=5586 updates=76 loss=15.594465632187692 q_mean=0.030654258756457192 f/c/r=0.03/0.13/0.84 hands/s=5656
+[TRAIN][ep=4000] eps=0.100 avg_r=-0.5430 buffer=7462 updates=326 loss=14.158154264450074 q_mean=-0.03912093700701371 f/c/r=0.01/0.19/0.80 hands/s=4530
+[TRAIN][ep=5000] eps=0.100 avg_r=-0.2630 buffer=9336 updates=576 loss=8.723761408805847 q_mean=-0.3619679347798228 f/c/r=0.03/0.18/0.79 hands/s=4183
+[CKPT] saved runs/leduc_20261028_132446/train_rule/checkpoints/qnet_ep5000.pt
+[TRAIN][ep=6000] eps=0.100 avg_r=-0.0900 buffer=11281 updates=826 loss=5.477206777572632 q_mean=-0.3183103541135788 f/c/r=0.07/0.21/0.72 hands/s=4492
+[TRAIN][ep=7000] eps=0.100 avg_r=+0.1860 buffer=13282 updates=1076 loss=4.627484648704529 q_mean=-0.2967591488659382 f/c/r=0.07/0.38/0.55 hands/s=4546
+[TRAIN][ep=8000] eps=0.100 avg_r=+0.3530 buffer=15219 updates=1326 loss=4.980553255081177 q_mean=-0.31306529442965986 f/c/r=0.07/0.29/0.64 hands/s=4625
+[TRAIN][ep=9000] eps=0.100 avg_r=+0.3460 buffer=17157 updates=1576 loss=4.106633239746094 q_mean=-0.308080834493041 f/c/r=0.08/0.29/0.63 hands/s=4578
+[EVAL][ep=10000] mean=+0.4470 unit/hand var=10.6682 win_rate=0.626
+[TRAIN][ep=10000] eps=0.100 avg_r=+0.3570 buffer=19122 updates=1826 loss=3.4708234252929686 q_mean=-0.257348978318274 f/c/r=0.08/0.30/0.62 hands/s=2241
+[CKPT] saved runs/leduc_20261028_132446/train_rule/checkpoints/qnet_ep10000.pt
+[TRAIN][ep=11000] eps=0.100 avg_r=+0.3310 buffer=21042 updates=2076 loss=3.7389149532318116 q_mean=-0.2387768401876092 f/c/r=0.09/0.29/0.62 hands/s=4613
+[TRAIN][ep=12000] eps=0.100 avg_r=+0.5420 buffer=22979 updates=2326 loss=5.169729300498963 q_mean=-0.32773785542696715 f/c/r=0.09/0.31/0.60 hands/s=4614
+[TRAIN][ep=13000] eps=0.100 avg_r=+0.4340 buffer=24880 updates=2576 loss=5.1494302043914795 q_mean=-0.2536731381341815 f/c/r=0.10/0.32/0.59 hands/s=4615
+[TRAIN][ep=14000] eps=0.100 avg_r=+0.2860 buffer=26792 updates=2826 loss=4.726847463607788 q_mean=-0.2613338263332844 f/c/r=0.11/0.33/0.56 hands/s=4666
+[TRAIN][ep=15000] eps=0.100 avg_r=+0.3560 buffer=28726 updates=3076 loss=4.9266888666152955 q_mean=-0.2437670360803604 f/c/r=0.10/0.32/0.58 hands/s=4641
+[CKPT] saved runs/leduc_20261028_132446/train_rule/checkpoints/qnet_ep15000.pt
+[TRAIN][ep=16000] eps=0.100 avg_r=+0.2990 buffer=30658 updates=3326 loss=5.196666540145874 q_mean=-0.21826908877491952 f/c/r=0.10/0.36/0.54 hands/s=4337
+[TRAIN][ep=17000] eps=0.100 avg_r=+0.4390 buffer=32618 updates=3576 loss=5.311945294380188 q_mean=-0.2012802859172225 f/c/r=0.09/0.39/0.52 hands/s=3949
+[TRAIN][ep=18000] eps=0.100 avg_r=+0.4420 buffer=34562 updates=3826 loss=4.992040585517883 q_mean=-0.1460438765361905 f/c/r=0.09/0.39/0.52 hands/s=4420
+[TRAIN][ep=19000] eps=0.100 avg_r=+0.4070 buffer=36517 updates=4076 loss=4.948667102813721 q_mean=-0.11407072330266237 f/c/r=0.09/0.37/0.53 hands/s=4524
+[EVAL][ep=20000] mean=+0.5715 unit/hand var=9.3049 win_rate=0.635
+[TRAIN][ep=20000] eps=0.100 avg_r=+0.5480 buffer=38503 updates=4326 loss=5.0341016039848325 q_mean=-0.10774685762822628 f/c/r=0.09/0.36/0.56 hands/s=2226
+[CKPT] saved runs/leduc_20261028_132446/train_rule/checkpoints/qnet_ep20000.pt
+[DONE] saved runs/leduc_20261028_132446/train_rule/qnet_final.pt

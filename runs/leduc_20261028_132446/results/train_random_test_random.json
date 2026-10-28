@@ -1,0 +1,1023 @@
+{
+  "summary": {
+    "game": "leduc",
+    "a": "runs/leduc_20261028_132446/train_random/qnet_final.pt",
+    "b": "random",
+    "seed": 56,
+    "time_sec": 1.4408860206604004,
+    "timestamp": "2026-10-28 13:25:34"
+  },
+  "stats": {
+    "hands": 10000,
+    "mean": 1.9285,
+    "variance": 40.48478775000001,
+    "win_rate": 0.7629,
+    "action_freq": {
+      "fold": 0.01565567334118571,
+      "call": 0.18860424028268552,
+      "raise": 0.7957400863761288
+    },
+    "hands_log": [
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Js"
+        ],
+        "board": "Qh",
+        "betting": "rc/rf",
+        "contrib": [
+          7,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Kh",
+          "Js"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qs",
+          "Jh"
+        ],
+        "board": "Qh",
+        "betting": "rrc/rrc",
+        "contrib": [
+          13,
+          13
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 13,
+          "1": -13
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Ks",
+          "Qh"
+        ],
+        "board": "Kh",
+        "betting": "crc/rrc",
+        "contrib": [
+          11,
+          11
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 11,
+          "1": -11
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Jh"
+        ],
+        "board": "Qs",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Jh",
+          "Qh"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qh",
+          "Ks"
+        ],
+        "board": "Qs",
+        "betting": "rc/rf",
+        "contrib": [
+          7,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Jh",
+          "Kh"
+        ],
+        "board": "Js",
+        "betting": "crrc/crrc",
+        "contrib": [
+          13,
+          13
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 13,
+          "1": -13
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Js",
+          "Kh"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Js",
+          "Jh"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Js"
+        ],
+        "board": "Ks",
+        "betting": "rc/rc",
+        "contrib": [
+          7,
+          7
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 7,
+          "1": -7
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Kh",
+          "Qh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Js",
+          "Kh"
+        ],
+        "board": "Qh",
+        "betting": "rc/rc",
+        "contrib": [
+          7,
+          7
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -7,
+          "1": 7
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Js",
+          "Qh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Ks"
+        ],
+        "board": "Js",
+        "betting": "rc/rc",
+        "contrib": [
+          7,
+          7
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Ks",
+          "Qs"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Qh"
+        ],
+        "board": "Qs",
+        "betting": "rrc/rc",
+        "contrib": [
+          9,
+          9
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -9,
+          "1": 9
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Js",
+          "Kh"
+        ],
+        "board": "Ks",
+        "betting": "crc/crrf",
+        "contrib": [
+          7,
+          11
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -7,
+          "1": 7
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qh",
+          "Qs"
+        ],
+        "board": "Js",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qh",
+          "Jh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Js"
+        ],
+        "board": "Jh",
+        "betting": "rc/rrc",
+        "contrib": [
+          11,
+          11
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -11,
+          "1": 11
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qs",
+          "Kh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Ks"
+        ],
+        "board": "Qs",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Ks",
+          "Jh"
+        ],
+        "board": "Kh",
+        "betting": "crc/rrc",
+        "contrib": [
+          11,
+          11
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 11,
+          "1": -11
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Jh",
+          "Ks"
+        ],
+        "board": "Js",
+        "betting": "rc/cc",
+        "contrib": [
+          3,
+          3
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Jh",
+          "Js"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Kh"
+        ],
+        "board": "Jh",
+        "betting": "rrc/rc",
+        "contrib": [
+          9,
+          9
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qh",
+          "Js"
+        ],
+        "board": "Kh",
+        "betting": "crc/crrc",
+        "contrib": [
+          11,
+          11
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 11,
+          "1": -11
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Qs"
+        ],
+        "board": "Js",
+        "betting": "rc/rf",
+        "contrib": [
+          7,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qh",
+          "Qs"
+        ],
+        "board": "Ks",
+        "betting": "crrc/crf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Js",
+          "Ks"
+        ],
+        "board": "Qs",
+        "betting": "rc/rf",
+        "contrib": [
+          7,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qs",
+          "Qh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Ks"
+        ],
+        "board": "Jh",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qs",
+          "Js"
+        ],
+        "board": "Ks",
+        "betting": "crc/crc",
+        "contrib": [
+          7,
+          7
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 7,
+          "1": -7
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Kh",
+          "Ks"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qs",
+          "Ks"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Js",
+          "Jh"
+        ],
+        "board": "Ks",
+        "betting": "rrc/rc",
+        "contrib": [
+          9,
+          9
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Js",
+          "Ks"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qs",
+          "Qh"
+        ],
+        "board": "Ks",
+        "betting": "rrc/rrc",
+        "contrib": [
+          13,
+          13
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qh",
+          "Jh"
+        ],
+        "board": "Qs",
+        "betting": "rrc/rrc",
+        "contrib": [
+          13,
+          13
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 13,
+          "1": -13
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Js",
+          "Kh"
+        ],
+        "board": "Jh",
+        "betting": "rrc/rc",
+        "contrib": [
+          9,
+          9
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 9,
+          "1": -9
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Ks",
+          "Kh"
+        ],
+        "board": "",
+        "betting": "crf",
+        "contrib": [
+          3,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qs",
+          "Ks"
+        ],
+        "board": "Js",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Kh",
+          "Jh"
+        ],
+        "board": "Qh",
+        "betting": "crc/crf",
+        "contrib": [
+          7,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Qh",
+          "Ks"
+        ],
+        "board": "Jh",
+        "betting": "rrc/rf",
+        "contrib": [
+          9,
+          5
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 5,
+          "1": -5
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Qs",
+          "Jh"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Qs"
+        ],
+        "board": "Jh",
+        "betting": "rrc/rrc",
+        "contrib": [
+          13,
+          13
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 13,
+          "1": -13
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Kh",
+          "Jh"
+        ],
+        "board": "Qh",
+        "betting": "crc/crrc",
+        "contrib": [
+          11,
+          11
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 11,
+          "1": -11
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 0,
+        "hole_cards": [
+          "Ks",
+          "Qh"
+        ],
+        "board": "Qs",
+        "betting": "rrc/rc",
+        "contrib": [
+          9,
+          9
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -9,
+          "1": 9
+        }
+      },
+      {
+        "game": "leduc",
+        "button": 1,
+        "hole_cards": [
+          "Ks",
+          "Js"
+        ],
+        "board": "",
+        "betting": "rrf",
+        "contrib": [
+          5,
+          3
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 3,
+          "1": -3
+        }
+      }
+    ]
+  }
+}

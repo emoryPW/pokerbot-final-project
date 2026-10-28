@@ -1,0 +1,2 @@
+{"episode": 10000, "opponent": "rule", "hands": 2000, "mean": 0.447, "variance": 10.668190999999998, "win_rate": 0.6265, "action_freq": {"fold": 0.11193047142480907, "call": 0.25862523044508823, "raise": 0.6294442981301027}}
+{"episode": 20000, "opponent": "rule", "hands": 2000, "mean": 0.5715, "variance": 9.304887750000002, "win_rate": 0.6355, "action_freq": {"fold": 0.09223935197282467, "call": 0.2984060621897047, "raise": 0.6093545858374706}}
