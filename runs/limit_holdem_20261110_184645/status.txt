@@ -1,0 +1,6 @@
+started 2026-11-10T18:46:45
+batch random,rule started 2026-11-10T18:46:45
+batch random,rule finished 2026-11-10T19:07:43
+batch self,pool started 2026-11-10T19:07:43
+batch self,pool finished 2026-11-10T19:34:30
+ALL DONE 2026-11-10T19:34:30

@@ -1,28 +1,19 @@
-"""Turn a play request into a fixed-length vector.
+"""Turn a play request into a fixed length vector, only include information the player can see.
 
-Only include information the player can see.
-
-The vector has four parts:
-    [cards | betting history | game details | legal action mask]
+The vector has four parts: [cards|betting history|game details|legal action mask]
 
 1. Cards:
-   Use separate channels for hole cards, each batch of board cards,
-   all board cards, and all known cards.
-   Each channel is a 0/1 vector with one entry per card in the deck:
-   52 entries for Hold'em or 6 for Leduc.
+    Store cards and the visible board cards using 0/1 vectors, 52 positions
+    for Hold'em and 6 for Leduc.
 
 2. Betting history:
-   Reserve num_rounds * slots * 6 entries.
-   Store actions in order within each round. Each action uses a one-hot
-   vector: [my fold/call/raise, opponent's fold/call/raise].
+    Keep track of both players' actions in each round using one-hot vectors.
 
 3. Game details:
-   Include whether I have the button, a one-hot round indicator,
-   and scaled values for the pot, both players' contributions,
-   the amount to call, and the number of raises this round.
+    Store the current round, pot size, button, bets, and raises.
 
 4. Legal action mask:
-   Three entries showing whether fold, call, and raise are allowed.
+    Three values showing whether fold, call, and raise are allowed.
 """
 
 import numpy as np

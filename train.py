@@ -1,7 +1,18 @@
 #!/usr/bin/env python3
-"""Train a DQN bot against a chosen baseline bot."""
+"""Train a DQN bot against a chosen baseline bot.
+
+--opponent can also be:
+    self: naive self-play against a frozen copy of the learner,
+          synced to the latest weights every --sync_interval hands.
+    pool: play against a pool of the learner's previous versions. A snapshot
+          is added every --pool_interval hands (all are kept), and each hand
+          uses one snapshot chosen uniformly at random.
+In both cases the opponent plays greedily, and evaluation is run against
+both the random and rule baselines.
+"""
 
 import argparse
+import copy
 import json
 import os
 import random
@@ -19,6 +30,8 @@ from env import GAME_CONFIGS, NUM_ACTIONS, EnvAgent
 from eval import evaluate
 
 LEARNER_PID = 0
+SELF_PLAY_OPPONENTS = ["self", "pool"]
+SELF_PLAY_EVAL_OPPONENTS = ["random", "rule"]   # Baselines used for evaluation in self-play and pool training.
 
 
 def log(path, message):
@@ -58,7 +71,25 @@ def train(args):
     learner_bot = DQNBot(game, q_net=q_net, device=device,
                          epsilon=args.epsilon, train=True)
     eval_bot = DQNBot(game, q_net=q_net, device=device, epsilon=0, train=False)
-    env = EnvAgent([learner_bot, BASELINE_BOTS[args.opponent](game)], game=game)
+
+    def snapshot():
+        """A greedy copy of the learner with its current weights."""
+        net = copy.deepcopy(q_net)
+        net.eval()
+        return DQNBot(game, q_net=net, device=device, epsilon=0, train=False)
+
+    pool = []
+    if args.opponent == "self":
+        opponent_bot = snapshot()
+        eval_opponents = SELF_PLAY_EVAL_OPPONENTS
+    elif args.opponent == "pool":
+        pool.append(snapshot())          # Start with the untrained network.
+        opponent_bot = pool[0]
+        eval_opponents = SELF_PLAY_EVAL_OPPONENTS
+    else:
+        opponent_bot = BASELINE_BOTS[args.opponent](game)
+        eval_opponents = [args.opponent]
+    env = EnvAgent([learner_bot, opponent_bot], game=game)
     log(stdout_path, f"[INIT] dir={work_dir} game={game} opponent={args.opponent} device={device}")
 
     def save(path, ep):
@@ -67,14 +98,15 @@ def train(args):
                     "config": config}, path)
 
     def evaluate_baseline(ep):
-        stats = evaluate(eval_bot, BASELINE_BOTS[args.opponent](game), game,
-                         num_hands=args.eval_hands, seed=10**7)
-        log(stdout_path, f"[EVAL][ep={ep}] mean={stats['mean']:+.4f} unit/hand "
-                         f"var={stats['variance']:.4f} win_rate={stats['win_rate']:.3f}")
-        record = {"episode": ep, "opponent": args.opponent,
-                  **{k: v for k, v in stats.items() if k != "hands_log"}}
-        with open(eval_log, "a", encoding="utf-8") as f:
-            f.write(json.dumps(record, ensure_ascii=False) + "\n")
+        for name in eval_opponents:
+            stats = evaluate(eval_bot, BASELINE_BOTS[name](game), game,
+                             num_hands=args.eval_hands, seed=10**7)
+            log(stdout_path, f"[EVAL][ep={ep}] opponent={name} mean={stats['mean']:+.4f} unit/hand "
+                             f"var={stats['variance']:.4f} win_rate={stats['win_rate']:.3f}")
+            record = {"episode": ep, "opponent": name,
+                      **{k: v for k, v in stats.items() if k != "hands_log"}}
+            with open(eval_log, "a", encoding="utf-8") as f:
+                f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
     rewards = deque(maxlen=args.print_interval)
     actions = np.zeros(NUM_ACTIONS, dtype=np.int64)
@@ -84,6 +116,9 @@ def train(args):
     for ep in range(1, args.episodes + 1):
         if ep % args.eval_interval == 0:
             evaluate_baseline(ep)
+
+        if args.opponent == "pool":
+            env.bots[1] = pool[np.random.randint(len(pool))]
 
         trajectories, returns = env.run_episode(
             seed=args.seed * 10**6 + ep, button=ep % 2)
@@ -99,6 +134,12 @@ def train(args):
                 loss, q = learner.update(buffer.sample(args.batch_size))
                 losses.append(loss)
                 q_values.append(q)
+
+        if args.opponent == "self" and ep % args.sync_interval == 0:
+            opponent_bot.q_net.load_state_dict(q_net.state_dict())
+        if args.opponent == "pool" and ep % args.pool_interval == 0:
+            pool.append(snapshot())
+            log(stdout_path, f"[POOL][ep={ep}] added a snapshot, pool size={len(pool)}")
 
         if ep % args.print_interval == 0:
             speed = args.print_interval / max(1e-9, time.time() - last_print)
@@ -135,9 +176,10 @@ def train(args):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Train a DQN bot against a baseline opponent")
+    p = argparse.ArgumentParser(description="Train a DQN bot against a baseline opponent, "
+                                            "itself (naive self-play), or a pool of its previous versions")
     p.add_argument("--game", default="limit_holdem", choices=list(GAME_CONFIGS))
-    p.add_argument("--opponent", default="rule", choices=list(BASELINE_BOTS))
+    p.add_argument("--opponent", default="rule", choices=list(BASELINE_BOTS) + SELF_PLAY_OPPONENTS)
     p.add_argument("--episodes", type=int, default=200000)
     p.add_argument("--seed", type=int, default=123)
     p.add_argument("--device", default="cpu")
@@ -157,6 +199,10 @@ def main():
     p.add_argument("--eval_hands", type=int, default=2000)
     p.add_argument("--save_interval", type=int, default=50000)
     p.add_argument("--epsilon", type=float, default=0.1, help="Keep the exploration rate fixed during training")
+    p.add_argument("--sync_interval", type=int, default=1000,
+                   help="--opponent self: copy the latest weights to the opponent every N hands")
+    p.add_argument("--pool_interval", type=int, default=5000,
+                   help="--opponent pool: add a snapshot of the learner to the pool every N hands")
     train(p.parse_args())
 
 

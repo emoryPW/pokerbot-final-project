@@ -1,0 +1,561 @@
+[INIT] dir=D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random game=limit_holdem opponent=random device=cpu
+[TRAIN][ep=1000] eps=0.100 avg_r=-0.4235 buffer=1066 updates=0 loss=None q_mean=None f/c/r=0.68/0.04/0.28 hands/s=3398
+[TRAIN][ep=2000] eps=0.100 avg_r=-0.3830 buffer=2120 updates=0 loss=None q_mean=None f/c/r=0.69/0.04/0.28 hands/s=3308
+[TRAIN][ep=3000] eps=0.100 avg_r=-0.3530 buffer=3165 updates=0 loss=None q_mean=None f/c/r=0.69/0.04/0.28 hands/s=3234
+[TRAIN][ep=4000] eps=0.100 avg_r=-0.4010 buffer=4216 updates=0 loss=None q_mean=None f/c/r=0.69/0.04/0.28 hands/s=2653
+[TRAIN][ep=5000] eps=0.100 avg_r=-0.1905 buffer=5404 updates=62 loss=1.6894583067586344 q_mean=5.201046963432624e-05 f/c/r=0.56/0.04/0.40 hands/s=1722
+[TRAIN][ep=6000] eps=0.100 avg_r=+2.6400 buffer=7655 updates=312 loss=2.5941755111217497 q_mean=-0.11658672710508108 f/c/r=0.02/0.08/0.90 hands/s=568
+[TRAIN][ep=7000] eps=0.100 avg_r=+2.5740 buffer=9842 updates=562 loss=4.157244077444076 q_mean=0.2139397881962359 f/c/r=0.02/0.08/0.90 hands/s=530
+[TRAIN][ep=8000] eps=0.100 avg_r=+2.4235 buffer=12035 updates=812 loss=4.869100853204727 q_mean=0.34150431349873545 f/c/r=0.03/0.09/0.89 hands/s=487
+[TRAIN][ep=9000] eps=0.100 avg_r=+2.2775 buffer=14278 updates=1062 loss=5.449714696407318 q_mean=0.5831926254332066 f/c/r=0.02/0.09/0.89 hands/s=582
+[EVAL][ep=10000] opponent=random mean=+2.9952 unit/hand var=23.6436 win_rate=0.966
+[TRAIN][ep=10000] eps=0.100 avg_r=+2.4355 buffer=16538 updates=1312 loss=5.460124050617218 q_mean=1.2352318377494813 f/c/r=0.03/0.08/0.89 hands/s=302
+[TRAIN][ep=11000] eps=0.100 avg_r=+2.3170 buffer=18801 updates=1562 loss=5.380674061059952 q_mean=1.3711496317386627 f/c/r=0.02/0.09/0.89 hands/s=628
+[TRAIN][ep=12000] eps=0.100 avg_r=+2.4645 buffer=21104 updates=1812 loss=5.877302802562713 q_mean=1.4921699175834655 f/c/r=0.03/0.09/0.88 hands/s=606
+[TRAIN][ep=13000] eps=0.100 avg_r=+2.4195 buffer=23320 updates=2062 loss=5.933110313415527 q_mean=1.6719446859359741 f/c/r=0.02/0.09/0.89 hands/s=657
+[TRAIN][ep=14000] eps=0.100 avg_r=+2.3155 buffer=25509 updates=2312 loss=6.192714435577392 q_mean=2.2102508530616762 f/c/r=0.02/0.12/0.86 hands/s=582
+[TRAIN][ep=15000] eps=0.100 avg_r=+2.6100 buffer=27931 updates=2562 loss=5.674929947376251 q_mean=2.3029260249137877 f/c/r=0.02/0.16/0.82 hands/s=557
+[TRAIN][ep=16000] eps=0.100 avg_r=+2.2140 buffer=30399 updates=2812 loss=6.011716005921364 q_mean=2.3511224675178526 f/c/r=0.03/0.17/0.80 hands/s=535
+[TRAIN][ep=17000] eps=0.100 avg_r=+2.6450 buffer=32882 updates=3062 loss=6.1367789261341095 q_mean=2.516400438785553 f/c/r=0.02/0.17/0.81 hands/s=499
+[TRAIN][ep=18000] eps=0.100 avg_r=+2.1215 buffer=35616 updates=3312 loss=6.087898046731949 q_mean=2.919981363296509 f/c/r=0.02/0.34/0.64 hands/s=485
+[TRAIN][ep=19000] eps=0.100 avg_r=+2.3325 buffer=38985 updates=3562 loss=6.8073686108589175 q_mean=2.962461380958557 f/c/r=0.02/0.48/0.50 hands/s=433
+[EVAL][ep=20000] opponent=random mean=+2.8530 unit/hand var=37.5474 win_rate=0.864
+[TRAIN][ep=20000] eps=0.100 avg_r=+2.1490 buffer=42511 updates=3812 loss=6.976830949306488 q_mean=2.990790826797485 f/c/r=0.02/0.55/0.42 hands/s=223
+[TRAIN][ep=21000] eps=0.100 avg_r=+2.5525 buffer=45879 updates=4062 loss=7.174335807323456 q_mean=3.040654504776001 f/c/r=0.02/0.53/0.45 hands/s=500
+[TRAIN][ep=22000] eps=0.100 avg_r=+2.7680 buffer=49429 updates=4312 loss=7.506555706977844 q_mean=3.350397477149963 f/c/r=0.02/0.55/0.43 hands/s=508
+[TRAIN][ep=23000] eps=0.100 avg_r=+2.4975 buffer=53116 updates=4562 loss=7.681104192256927 q_mean=3.3476256647109985 f/c/r=0.02/0.56/0.42 hands/s=498
+[TRAIN][ep=24000] eps=0.100 avg_r=+2.2975 buffer=56614 updates=4812 loss=7.816032915592194 q_mean=3.361011848449707 f/c/r=0.02/0.54/0.44 hands/s=511
+[TRAIN][ep=25000] eps=0.100 avg_r=+2.4145 buffer=60217 updates=5062 loss=8.181034616470336 q_mean=3.3723453063964843 f/c/r=0.02/0.54/0.44 hands/s=437
+[TRAIN][ep=26000] eps=0.100 avg_r=+2.4025 buffer=63791 updates=5312 loss=8.246742831230163 q_mean=3.55554075050354 f/c/r=0.02/0.53/0.45 hands/s=534
+[TRAIN][ep=27000] eps=0.100 avg_r=+2.6405 buffer=67333 updates=5562 loss=8.117741848945618 q_mean=3.6252546281814575 f/c/r=0.02/0.53/0.45 hands/s=586
+[TRAIN][ep=28000] eps=0.100 avg_r=+2.5875 buffer=70916 updates=5812 loss=8.002632843971252 q_mean=3.6142252321243284 f/c/r=0.02/0.52/0.46 hands/s=559
+[TRAIN][ep=29000] eps=0.100 avg_r=+2.6600 buffer=74331 updates=6062 loss=8.119059894561767 q_mean=3.6106385889053345 f/c/r=0.02/0.51/0.48 hands/s=561
+[EVAL][ep=30000] opponent=random mean=+2.8740 unit/hand var=40.6404 win_rate=0.876
+[TRAIN][ep=30000] eps=0.100 avg_r=+2.3665 buffer=77915 updates=6312 loss=8.305085326194764 q_mean=3.722968578338623 f/c/r=0.02/0.52/0.46 hands/s=271
+[TRAIN][ep=31000] eps=0.100 avg_r=+2.8365 buffer=81417 updates=6562 loss=8.002953157424926 q_mean=3.719840494155884 f/c/r=0.02/0.50/0.48 hands/s=570
+[TRAIN][ep=32000] eps=0.100 avg_r=+2.8300 buffer=84930 updates=6812 loss=8.678440211296081 q_mean=3.7214959106445313 f/c/r=0.01/0.49/0.49 hands/s=557
+[TRAIN][ep=33000] eps=0.100 avg_r=+2.4995 buffer=88478 updates=7062 loss=8.521192806243896 q_mean=3.8010929822921753 f/c/r=0.02/0.49/0.49 hands/s=575
+[TRAIN][ep=34000] eps=0.100 avg_r=+2.7180 buffer=91856 updates=7312 loss=8.547687425136566 q_mean=3.887753354072571 f/c/r=0.02/0.46/0.52 hands/s=577
+[TRAIN][ep=35000] eps=0.100 avg_r=+2.7390 buffer=95263 updates=7562 loss=8.522445711135864 q_mean=3.9178853425979616 f/c/r=0.02/0.46/0.52 hands/s=587
+[TRAIN][ep=36000] eps=0.100 avg_r=+2.9745 buffer=98643 updates=7812 loss=8.819475241661072 q_mean=3.912256911277771 f/c/r=0.02/0.46/0.51 hands/s=570
+[TRAIN][ep=37000] eps=0.100 avg_r=+2.6045 buffer=101954 updates=8062 loss=8.635022336959839 q_mean=3.9507802534103393 f/c/r=0.02/0.47/0.51 hands/s=524
+[TRAIN][ep=38000] eps=0.100 avg_r=+2.7290 buffer=105228 updates=8312 loss=8.925495485305786 q_mean=3.841695534706116 f/c/r=0.02/0.46/0.52 hands/s=555
+[TRAIN][ep=39000] eps=0.100 avg_r=+2.4450 buffer=108384 updates=8562 loss=8.612139993667602 q_mean=3.9028180751800536 f/c/r=0.03/0.45/0.53 hands/s=547
+[EVAL][ep=40000] opponent=random mean=+3.3540 unit/hand var=32.7169 win_rate=0.927
+[TRAIN][ep=40000] eps=0.100 avg_r=+2.6145 buffer=111623 updates=8812 loss=8.826543790817261 q_mean=3.8573845748901365 f/c/r=0.02/0.44/0.54 hands/s=283
+[TRAIN][ep=41000] eps=0.100 avg_r=+2.5050 buffer=114884 updates=9062 loss=8.825907486915588 q_mean=3.8238886575698854 f/c/r=0.02/0.44/0.54 hands/s=549
+[TRAIN][ep=42000] eps=0.100 avg_r=+2.6420 buffer=118120 updates=9312 loss=9.036289828300475 q_mean=3.7368795194625855 f/c/r=0.02/0.39/0.59 hands/s=609
+[TRAIN][ep=43000] eps=0.100 avg_r=+2.8195 buffer=121298 updates=9562 loss=8.320759110450744 q_mean=3.765656841278076 f/c/r=0.02/0.41/0.56 hands/s=594
+[TRAIN][ep=44000] eps=0.100 avg_r=+2.8200 buffer=124320 updates=9812 loss=8.258989317417145 q_mean=3.739914022445679 f/c/r=0.03/0.39/0.58 hands/s=621
+[TRAIN][ep=45000] eps=0.100 avg_r=+2.9610 buffer=127416 updates=10062 loss=8.183759069442749 q_mean=3.774570046424866 f/c/r=0.02/0.40/0.58 hands/s=608
+[TRAIN][ep=46000] eps=0.100 avg_r=+2.7575 buffer=130480 updates=10312 loss=8.290960127830505 q_mean=3.8009894990921023 f/c/r=0.02/0.40/0.58 hands/s=569
+[TRAIN][ep=47000] eps=0.100 avg_r=+2.7845 buffer=133430 updates=10562 loss=8.36426143836975 q_mean=3.789369743347168 f/c/r=0.02/0.39/0.59 hands/s=615
+[TRAIN][ep=48000] eps=0.100 avg_r=+2.4690 buffer=136481 updates=10812 loss=8.141093221664429 q_mean=3.8175622234344484 f/c/r=0.02/0.38/0.59 hands/s=596
+[TRAIN][ep=49000] eps=0.100 avg_r=+2.6710 buffer=139672 updates=11062 loss=8.827547991752624 q_mean=3.8261897401809692 f/c/r=0.02/0.40/0.58 hands/s=607
+[EVAL][ep=50000] opponent=random mean=+3.3142 unit/hand var=33.2929 win_rate=0.933
+[TRAIN][ep=50000] eps=0.100 avg_r=+2.5580 buffer=142629 updates=11312 loss=8.51210781955719 q_mean=3.9145512342453004 f/c/r=0.03/0.40/0.57 hands/s=290
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep50000.pt
+[TRAIN][ep=51000] eps=0.100 avg_r=+2.5575 buffer=145726 updates=11562 loss=8.576039402008057 q_mean=3.933560673713684 f/c/r=0.03/0.39/0.58 hands/s=551
+[TRAIN][ep=52000] eps=0.100 avg_r=+2.9480 buffer=148896 updates=11812 loss=8.384521147727966 q_mean=3.9283132753372194 f/c/r=0.02/0.40/0.58 hands/s=410
+[TRAIN][ep=53000] eps=0.100 avg_r=+2.8920 buffer=152062 updates=12062 loss=8.598125827789307 q_mean=3.9772954664230347 f/c/r=0.02/0.44/0.54 hands/s=404
+[TRAIN][ep=54000] eps=0.100 avg_r=+2.8030 buffer=155263 updates=12312 loss=8.054738165855408 q_mean=4.069024188041687 f/c/r=0.02/0.42/0.55 hands/s=555
+[TRAIN][ep=55000] eps=0.100 avg_r=+2.6445 buffer=158417 updates=12562 loss=8.653470746040345 q_mean=4.056812677383423 f/c/r=0.02/0.41/0.57 hands/s=638
+[TRAIN][ep=56000] eps=0.100 avg_r=+2.7410 buffer=161653 updates=12812 loss=8.31635809326172 q_mean=4.064552589416504 f/c/r=0.02/0.42/0.56 hands/s=580
+[TRAIN][ep=57000] eps=0.100 avg_r=+2.4040 buffer=164877 updates=13062 loss=8.314201001167298 q_mean=4.084645295143128 f/c/r=0.02/0.42/0.56 hands/s=558
+[TRAIN][ep=58000] eps=0.100 avg_r=+2.9175 buffer=168139 updates=13312 loss=8.496306980133056 q_mean=4.114226227760315 f/c/r=0.02/0.43/0.55 hands/s=620
+[TRAIN][ep=59000] eps=0.100 avg_r=+2.9280 buffer=171346 updates=13562 loss=8.84183097076416 q_mean=4.1032165184021 f/c/r=0.02/0.44/0.54 hands/s=571
+[EVAL][ep=60000] opponent=random mean=+3.3302 unit/hand var=34.6576 win_rate=0.918
+[TRAIN][ep=60000] eps=0.100 avg_r=+2.7985 buffer=174540 updates=13812 loss=8.365361090660095 q_mean=4.120307340621948 f/c/r=0.02/0.41/0.57 hands/s=289
+[TRAIN][ep=61000] eps=0.100 avg_r=+2.8500 buffer=177767 updates=14062 loss=8.721859419822692 q_mean=4.133094968795777 f/c/r=0.02/0.44/0.54 hands/s=603
+[TRAIN][ep=62000] eps=0.100 avg_r=+2.7415 buffer=181080 updates=14312 loss=8.666741708755493 q_mean=4.117091944694519 f/c/r=0.02/0.47/0.51 hands/s=609
+[TRAIN][ep=63000] eps=0.100 avg_r=+2.4730 buffer=184476 updates=14562 loss=8.890015528678894 q_mean=4.106157608032227 f/c/r=0.02/0.46/0.52 hands/s=560
+[TRAIN][ep=64000] eps=0.100 avg_r=+2.7205 buffer=187680 updates=14812 loss=8.26653150844574 q_mean=4.155375581741333 f/c/r=0.02/0.42/0.56 hands/s=597
+[TRAIN][ep=65000] eps=0.100 avg_r=+2.3380 buffer=190959 updates=15062 loss=8.681655081748962 q_mean=4.141979272842407 f/c/r=0.02/0.46/0.53 hands/s=582
+[TRAIN][ep=66000] eps=0.100 avg_r=+2.8240 buffer=194236 updates=15312 loss=8.486476990699767 q_mean=4.0797809257507325 f/c/r=0.02/0.42/0.56 hands/s=565
+[TRAIN][ep=67000] eps=0.100 avg_r=+2.9315 buffer=197453 updates=15562 loss=8.35045041513443 q_mean=4.0542325258255 f/c/r=0.03/0.41/0.56 hands/s=559
+[TRAIN][ep=68000] eps=0.100 avg_r=+2.7845 buffer=200000 updates=15812 loss=8.815507791519165 q_mean=4.073710868835449 f/c/r=0.02/0.44/0.55 hands/s=548
+[TRAIN][ep=69000] eps=0.100 avg_r=+2.4125 buffer=200000 updates=16062 loss=8.341451354503631 q_mean=4.15962887096405 f/c/r=0.02/0.41/0.57 hands/s=569
+[EVAL][ep=70000] opponent=random mean=+3.3228 unit/hand var=37.0417 win_rate=0.915
+[TRAIN][ep=70000] eps=0.100 avg_r=+2.8375 buffer=200000 updates=16312 loss=8.720570449829102 q_mean=4.200693912506104 f/c/r=0.02/0.42/0.56 hands/s=282
+[TRAIN][ep=71000] eps=0.100 avg_r=+2.7650 buffer=200000 updates=16562 loss=8.528975995063782 q_mean=4.204685364723206 f/c/r=0.02/0.42/0.56 hands/s=586
+[TRAIN][ep=72000] eps=0.100 avg_r=+2.9050 buffer=200000 updates=16812 loss=8.982876518249512 q_mean=4.20220275592804 f/c/r=0.02/0.42/0.57 hands/s=583
+[TRAIN][ep=73000] eps=0.100 avg_r=+2.7555 buffer=200000 updates=17062 loss=8.58283422756195 q_mean=4.241832142829895 f/c/r=0.02/0.42/0.56 hands/s=613
+[TRAIN][ep=74000] eps=0.100 avg_r=+2.9165 buffer=200000 updates=17312 loss=8.727558240890502 q_mean=4.278202784538269 f/c/r=0.02/0.44/0.55 hands/s=583
+[TRAIN][ep=75000] eps=0.100 avg_r=+2.6220 buffer=200000 updates=17562 loss=8.644578518867492 q_mean=4.28349645614624 f/c/r=0.02/0.43/0.55 hands/s=586
+[TRAIN][ep=76000] eps=0.100 avg_r=+2.6700 buffer=200000 updates=17812 loss=8.512488474845886 q_mean=4.284483001708985 f/c/r=0.02/0.41/0.56 hands/s=587
+[TRAIN][ep=77000] eps=0.100 avg_r=+2.8625 buffer=200000 updates=18062 loss=8.776608389854431 q_mean=4.261849287986755 f/c/r=0.02/0.46/0.52 hands/s=589
+[TRAIN][ep=78000] eps=0.100 avg_r=+2.7345 buffer=200000 updates=18312 loss=8.40332390832901 q_mean=4.3240391569137575 f/c/r=0.02/0.45/0.53 hands/s=622
+[TRAIN][ep=79000] eps=0.100 avg_r=+2.9655 buffer=200000 updates=18562 loss=9.061562094688416 q_mean=4.26562956237793 f/c/r=0.02/0.44/0.54 hands/s=551
+[EVAL][ep=80000] opponent=random mean=+3.2612 unit/hand var=38.2259 win_rate=0.894
+[TRAIN][ep=80000] eps=0.100 avg_r=+2.6030 buffer=200000 updates=18812 loss=8.397466889381409 q_mean=4.310840226173401 f/c/r=0.02/0.45/0.53 hands/s=274
+[TRAIN][ep=81000] eps=0.100 avg_r=+2.7100 buffer=200000 updates=19062 loss=8.446836999893188 q_mean=4.325356235504151 f/c/r=0.02/0.44/0.54 hands/s=564
+[TRAIN][ep=82000] eps=0.100 avg_r=+2.9695 buffer=200000 updates=19312 loss=8.424101796627046 q_mean=4.347565912246704 f/c/r=0.02/0.43/0.55 hands/s=549
+[TRAIN][ep=83000] eps=0.100 avg_r=+2.7345 buffer=200000 updates=19562 loss=8.807329357147216 q_mean=4.351799179077148 f/c/r=0.02/0.45/0.53 hands/s=591
+[TRAIN][ep=84000] eps=0.100 avg_r=+2.6200 buffer=200000 updates=19812 loss=8.99449048614502 q_mean=4.348802319526673 f/c/r=0.03/0.45/0.52 hands/s=572
+[TRAIN][ep=85000] eps=0.100 avg_r=+2.8875 buffer=200000 updates=20062 loss=8.781277970314026 q_mean=4.351637126922608 f/c/r=0.03/0.43/0.55 hands/s=567
+[TRAIN][ep=86000] eps=0.100 avg_r=+2.8400 buffer=200000 updates=20312 loss=8.617566714286804 q_mean=4.387388517379761 f/c/r=0.02/0.44/0.54 hands/s=562
+[TRAIN][ep=87000] eps=0.100 avg_r=+2.7695 buffer=200000 updates=20562 loss=9.054394170761109 q_mean=4.354654411315918 f/c/r=0.02/0.44/0.54 hands/s=548
+[TRAIN][ep=88000] eps=0.100 avg_r=+2.7510 buffer=200000 updates=20812 loss=8.845705382347107 q_mean=4.395955734252929 f/c/r=0.02/0.46/0.52 hands/s=575
+[TRAIN][ep=89000] eps=0.100 avg_r=+2.5900 buffer=200000 updates=21062 loss=8.558570761680603 q_mean=4.383906720161438 f/c/r=0.02/0.44/0.53 hands/s=542
+[EVAL][ep=90000] opponent=random mean=+3.0808 unit/hand var=38.2629 win_rate=0.903
+[TRAIN][ep=90000] eps=0.100 avg_r=+2.5490 buffer=200000 updates=21312 loss=8.525983695030213 q_mean=4.370407635688782 f/c/r=0.03/0.45/0.53 hands/s=274
+[TRAIN][ep=91000] eps=0.100 avg_r=+2.8080 buffer=200000 updates=21562 loss=8.71524320411682 q_mean=4.350449690818786 f/c/r=0.02/0.45/0.53 hands/s=536
+[TRAIN][ep=92000] eps=0.100 avg_r=+2.6040 buffer=200000 updates=21812 loss=8.704963087081909 q_mean=4.3245991468429565 f/c/r=0.02/0.41/0.57 hands/s=587
+[TRAIN][ep=93000] eps=0.100 avg_r=+2.5060 buffer=200000 updates=22062 loss=8.18347372341156 q_mean=4.366594676017761 f/c/r=0.02/0.43/0.54 hands/s=550
+[TRAIN][ep=94000] eps=0.100 avg_r=+2.8295 buffer=200000 updates=22312 loss=8.682055720806122 q_mean=4.280425595283508 f/c/r=0.02/0.43/0.55 hands/s=562
+[TRAIN][ep=95000] eps=0.100 avg_r=+2.7605 buffer=200000 updates=22562 loss=8.32075819015503 q_mean=4.350123383522034 f/c/r=0.03/0.42/0.56 hands/s=618
+[TRAIN][ep=96000] eps=0.100 avg_r=+2.4330 buffer=200000 updates=22812 loss=8.568007792472839 q_mean=4.3237385654449465 f/c/r=0.02/0.45/0.53 hands/s=549
+[TRAIN][ep=97000] eps=0.100 avg_r=+3.0790 buffer=200000 updates=23062 loss=8.450744423866272 q_mean=4.358098682403565 f/c/r=0.02/0.41/0.57 hands/s=590
+[TRAIN][ep=98000] eps=0.100 avg_r=+2.6950 buffer=200000 updates=23312 loss=8.230245175361633 q_mean=4.360280508995056 f/c/r=0.03/0.43/0.55 hands/s=553
+[TRAIN][ep=99000] eps=0.100 avg_r=+2.8560 buffer=200000 updates=23562 loss=8.751575806617737 q_mean=4.366674029350281 f/c/r=0.02/0.42/0.56 hands/s=583
+[EVAL][ep=100000] opponent=random mean=+3.4598 unit/hand var=34.8898 win_rate=0.924
+[TRAIN][ep=100000] eps=0.100 avg_r=+2.4825 buffer=200000 updates=23812 loss=8.370094093322754 q_mean=4.373234141349792 f/c/r=0.02/0.41/0.57 hands/s=268
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep100000.pt
+[TRAIN][ep=101000] eps=0.100 avg_r=+2.8880 buffer=200000 updates=24062 loss=8.812237662792207 q_mean=4.357319726943969 f/c/r=0.02/0.46/0.52 hands/s=532
+[TRAIN][ep=102000] eps=0.100 avg_r=+2.9285 buffer=200000 updates=24312 loss=8.133644952774048 q_mean=4.352637412071228 f/c/r=0.02/0.44/0.54 hands/s=541
+[TRAIN][ep=103000] eps=0.100 avg_r=+2.7240 buffer=200000 updates=24562 loss=8.447848430156707 q_mean=4.321609691619873 f/c/r=0.02/0.46/0.52 hands/s=563
+[TRAIN][ep=104000] eps=0.100 avg_r=+3.0955 buffer=200000 updates=24812 loss=8.230196744918823 q_mean=4.3386155195236205 f/c/r=0.02/0.43/0.55 hands/s=558
+[TRAIN][ep=105000] eps=0.100 avg_r=+2.9240 buffer=200000 updates=25062 loss=8.554421514511109 q_mean=4.303580627441407 f/c/r=0.02/0.44/0.54 hands/s=591
+[TRAIN][ep=106000] eps=0.100 avg_r=+2.8140 buffer=200000 updates=25312 loss=8.900524676322936 q_mean=4.293683874130249 f/c/r=0.02/0.43/0.55 hands/s=571
+[TRAIN][ep=107000] eps=0.100 avg_r=+2.6805 buffer=200000 updates=25562 loss=8.413106733322143 q_mean=4.296059286117553 f/c/r=0.02/0.43/0.55 hands/s=557
+[TRAIN][ep=108000] eps=0.100 avg_r=+2.7840 buffer=200000 updates=25812 loss=8.644227606773377 q_mean=4.31472050857544 f/c/r=0.02/0.41/0.56 hands/s=563
+[TRAIN][ep=109000] eps=0.100 avg_r=+3.0410 buffer=200000 updates=26062 loss=8.423974760055541 q_mean=4.314108132362366 f/c/r=0.03/0.42/0.56 hands/s=533
+[EVAL][ep=110000] opponent=random mean=+3.2582 unit/hand var=35.9722 win_rate=0.923
+[TRAIN][ep=110000] eps=0.100 avg_r=+2.8335 buffer=200000 updates=26312 loss=8.743666730880737 q_mean=4.383691020965577 f/c/r=0.02/0.44/0.54 hands/s=276
+[TRAIN][ep=111000] eps=0.100 avg_r=+2.8615 buffer=200000 updates=26562 loss=8.505388533592225 q_mean=4.407162899971008 f/c/r=0.02/0.42/0.56 hands/s=599
+[TRAIN][ep=112000] eps=0.100 avg_r=+2.8325 buffer=200000 updates=26812 loss=8.49193774318695 q_mean=4.3679703330993656 f/c/r=0.02/0.42/0.56 hands/s=615
+[TRAIN][ep=113000] eps=0.100 avg_r=+2.3455 buffer=200000 updates=27062 loss=8.752123569488525 q_mean=4.353579243659973 f/c/r=0.03/0.44/0.53 hands/s=541
+[TRAIN][ep=114000] eps=0.100 avg_r=+2.9290 buffer=200000 updates=27312 loss=8.293214847564697 q_mean=4.29823810005188 f/c/r=0.02/0.40/0.58 hands/s=539
+[TRAIN][ep=115000] eps=0.100 avg_r=+2.5360 buffer=200000 updates=27562 loss=8.448863404273986 q_mean=4.26682958984375 f/c/r=0.03/0.42/0.55 hands/s=568
+[TRAIN][ep=116000] eps=0.100 avg_r=+2.9535 buffer=200000 updates=27812 loss=8.438925847053527 q_mean=4.25793791770935 f/c/r=0.02/0.40/0.58 hands/s=558
+[TRAIN][ep=117000] eps=0.100 avg_r=+2.6725 buffer=200000 updates=28062 loss=8.398559086322784 q_mean=4.260367325782775 f/c/r=0.02/0.41/0.57 hands/s=565
+[TRAIN][ep=118000] eps=0.100 avg_r=+2.6655 buffer=200000 updates=28312 loss=8.702967884063721 q_mean=4.2393541421890255 f/c/r=0.02/0.43/0.55 hands/s=585
+[TRAIN][ep=119000] eps=0.100 avg_r=+2.7580 buffer=200000 updates=28562 loss=8.320460339546203 q_mean=4.285837274551391 f/c/r=0.02/0.41/0.57 hands/s=582
+[EVAL][ep=120000] opponent=random mean=+3.0198 unit/hand var=37.3027 win_rate=0.915
+[TRAIN][ep=120000] eps=0.100 avg_r=+2.5115 buffer=200000 updates=28812 loss=8.565040835380554 q_mean=4.211073755264282 f/c/r=0.02/0.41/0.57 hands/s=271
+[TRAIN][ep=121000] eps=0.100 avg_r=+2.7105 buffer=200000 updates=29062 loss=8.608231126308441 q_mean=4.272435996055603 f/c/r=0.03/0.40/0.57 hands/s=539
+[TRAIN][ep=122000] eps=0.100 avg_r=+2.8200 buffer=200000 updates=29312 loss=8.430816325187683 q_mean=4.21227011680603 f/c/r=0.02/0.41/0.57 hands/s=482
+[TRAIN][ep=123000] eps=0.100 avg_r=+2.4820 buffer=200000 updates=29562 loss=8.684626779556275 q_mean=4.210598603248596 f/c/r=0.03/0.39/0.58 hands/s=554
+[TRAIN][ep=124000] eps=0.100 avg_r=+2.7060 buffer=200000 updates=29812 loss=8.896738594055176 q_mean=4.181733916282654 f/c/r=0.02/0.38/0.61 hands/s=615
+[TRAIN][ep=125000] eps=0.100 avg_r=+2.8620 buffer=200000 updates=30062 loss=8.803438901424409 q_mean=4.212431209564209 f/c/r=0.02/0.40/0.57 hands/s=572
+[TRAIN][ep=126000] eps=0.100 avg_r=+2.6560 buffer=200000 updates=30312 loss=8.698599755764008 q_mean=4.223313156127929 f/c/r=0.03/0.42/0.55 hands/s=568
+[TRAIN][ep=127000] eps=0.100 avg_r=+2.6325 buffer=200000 updates=30562 loss=8.733830341339111 q_mean=4.258561722755432 f/c/r=0.02/0.39/0.59 hands/s=559
+[TRAIN][ep=128000] eps=0.100 avg_r=+2.5435 buffer=200000 updates=30812 loss=8.819032301425933 q_mean=4.234533337593079 f/c/r=0.02/0.42/0.56 hands/s=530
+[TRAIN][ep=129000] eps=0.100 avg_r=+2.6225 buffer=200000 updates=31062 loss=8.559341406822204 q_mean=4.2357599763870235 f/c/r=0.02/0.42/0.56 hands/s=548
+[EVAL][ep=130000] opponent=random mean=+3.3170 unit/hand var=35.1405 win_rate=0.924
+[TRAIN][ep=130000] eps=0.100 avg_r=+2.6545 buffer=200000 updates=31312 loss=8.320564870357513 q_mean=4.29736005973816 f/c/r=0.02/0.40/0.58 hands/s=284
+[TRAIN][ep=131000] eps=0.100 avg_r=+2.7915 buffer=200000 updates=31562 loss=8.460185023307801 q_mean=4.232397773742676 f/c/r=0.02/0.41/0.56 hands/s=567
+[TRAIN][ep=132000] eps=0.100 avg_r=+2.6925 buffer=200000 updates=31812 loss=8.60035260105133 q_mean=4.26045799446106 f/c/r=0.02/0.42/0.56 hands/s=543
+[TRAIN][ep=133000] eps=0.100 avg_r=+2.8790 buffer=200000 updates=32062 loss=8.587334823608398 q_mean=4.285951080322266 f/c/r=0.02/0.41/0.57 hands/s=543
+[TRAIN][ep=134000] eps=0.100 avg_r=+2.5655 buffer=200000 updates=32312 loss=8.581165753364562 q_mean=4.276638022422791 f/c/r=0.02/0.42/0.56 hands/s=534
+[TRAIN][ep=135000] eps=0.100 avg_r=+2.6960 buffer=200000 updates=32562 loss=8.481525789260864 q_mean=4.268361180305481 f/c/r=0.02/0.43/0.55 hands/s=551
+[TRAIN][ep=136000] eps=0.100 avg_r=+2.5115 buffer=200000 updates=32812 loss=8.418454320907593 q_mean=4.268513360977173 f/c/r=0.02/0.41/0.57 hands/s=540
+[TRAIN][ep=137000] eps=0.100 avg_r=+2.4925 buffer=200000 updates=33062 loss=9.082931652069092 q_mean=4.255195043563843 f/c/r=0.02/0.42/0.56 hands/s=524
+[TRAIN][ep=138000] eps=0.100 avg_r=+2.2985 buffer=200000 updates=33312 loss=8.86363906431198 q_mean=4.210739468574524 f/c/r=0.02/0.41/0.57 hands/s=564
+[TRAIN][ep=139000] eps=0.100 avg_r=+2.5030 buffer=200000 updates=33562 loss=9.150544088363647 q_mean=4.1920681571960445 f/c/r=0.02/0.42/0.56 hands/s=547
+[EVAL][ep=140000] opponent=random mean=+3.0412 unit/hand var=37.7814 win_rate=0.901
+[TRAIN][ep=140000] eps=0.100 avg_r=+2.5735 buffer=200000 updates=33812 loss=8.621664630889892 q_mean=4.247833351135254 f/c/r=0.02/0.44/0.54 hands/s=263
+[TRAIN][ep=141000] eps=0.100 avg_r=+2.7190 buffer=200000 updates=34062 loss=8.862999803066254 q_mean=4.224444097518921 f/c/r=0.02/0.43/0.55 hands/s=560
+[TRAIN][ep=142000] eps=0.100 avg_r=+2.9690 buffer=200000 updates=34312 loss=8.598742660522461 q_mean=4.323068818092346 f/c/r=0.02/0.44/0.54 hands/s=507
+[TRAIN][ep=143000] eps=0.100 avg_r=+2.4115 buffer=200000 updates=34562 loss=8.43537171459198 q_mean=4.270185062408447 f/c/r=0.02/0.44/0.54 hands/s=547
+[TRAIN][ep=144000] eps=0.100 avg_r=+3.0080 buffer=200000 updates=34812 loss=8.83625646018982 q_mean=4.268715921401977 f/c/r=0.02/0.45/0.52 hands/s=501
+[TRAIN][ep=145000] eps=0.100 avg_r=+3.1425 buffer=200000 updates=35062 loss=8.706114624023437 q_mean=4.329028534889221 f/c/r=0.02/0.43/0.55 hands/s=552
+[TRAIN][ep=146000] eps=0.100 avg_r=+2.7560 buffer=200000 updates=35312 loss=8.597749601364136 q_mean=4.421352297782898 f/c/r=0.02/0.46/0.52 hands/s=550
+[TRAIN][ep=147000] eps=0.100 avg_r=+2.5580 buffer=200000 updates=35562 loss=8.504134399414063 q_mean=4.391992705345154 f/c/r=0.02/0.49/0.49 hands/s=526
+[TRAIN][ep=148000] eps=0.100 avg_r=+2.6885 buffer=200000 updates=35812 loss=9.06450062084198 q_mean=4.41352214717865 f/c/r=0.02/0.46/0.52 hands/s=546
+[TRAIN][ep=149000] eps=0.100 avg_r=+2.6180 buffer=200000 updates=36062 loss=8.679536732673645 q_mean=4.3592047033309935 f/c/r=0.02/0.45/0.53 hands/s=504
+[EVAL][ep=150000] opponent=random mean=+3.3992 unit/hand var=35.4162 win_rate=0.917
+[TRAIN][ep=150000] eps=0.100 avg_r=+2.6185 buffer=200000 updates=36312 loss=8.883175159454346 q_mean=4.276920588493347 f/c/r=0.02/0.45/0.53 hands/s=268
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep150000.pt
+[TRAIN][ep=151000] eps=0.100 avg_r=+2.8040 buffer=200000 updates=36562 loss=8.73903563451767 q_mean=4.326208065986633 f/c/r=0.02/0.45/0.52 hands/s=507
+[TRAIN][ep=152000] eps=0.100 avg_r=+2.7425 buffer=200000 updates=36812 loss=9.044949660301208 q_mean=4.309816226005554 f/c/r=0.02/0.46/0.52 hands/s=490
+[TRAIN][ep=153000] eps=0.100 avg_r=+3.0050 buffer=200000 updates=37062 loss=8.49445359134674 q_mean=4.333478899002075 f/c/r=0.02/0.46/0.52 hands/s=556
+[TRAIN][ep=154000] eps=0.100 avg_r=+2.6450 buffer=200000 updates=37312 loss=8.364143213272095 q_mean=4.454874929428101 f/c/r=0.02/0.44/0.54 hands/s=548
+[TRAIN][ep=155000] eps=0.100 avg_r=+2.8230 buffer=200000 updates=37562 loss=9.049372213363647 q_mean=4.444621574401856 f/c/r=0.02/0.46/0.52 hands/s=539
+[TRAIN][ep=156000] eps=0.100 avg_r=+2.7630 buffer=200000 updates=37812 loss=8.896485716819763 q_mean=4.444456865310669 f/c/r=0.02/0.48/0.50 hands/s=531
+[TRAIN][ep=157000] eps=0.100 avg_r=+2.7380 buffer=200000 updates=38062 loss=8.571588399887085 q_mean=4.43426104927063 f/c/r=0.02/0.46/0.52 hands/s=499
+[TRAIN][ep=158000] eps=0.100 avg_r=+2.6595 buffer=200000 updates=38312 loss=8.675897130012512 q_mean=4.436570709228516 f/c/r=0.03/0.45/0.53 hands/s=550
+[TRAIN][ep=159000] eps=0.100 avg_r=+2.5335 buffer=200000 updates=38562 loss=8.96991298007965 q_mean=4.419873411178589 f/c/r=0.02/0.44/0.54 hands/s=505
+[EVAL][ep=160000] opponent=random mean=+3.4888 unit/hand var=34.0840 win_rate=0.916
+[TRAIN][ep=160000] eps=0.100 avg_r=+2.9000 buffer=200000 updates=38812 loss=8.515855525970458 q_mean=4.411373068809509 f/c/r=0.02/0.46/0.52 hands/s=260
+[TRAIN][ep=161000] eps=0.100 avg_r=+2.6695 buffer=200000 updates=39062 loss=8.820540170669556 q_mean=4.489909371376037 f/c/r=0.02/0.47/0.51 hands/s=515
+[TRAIN][ep=162000] eps=0.100 avg_r=+2.9280 buffer=200000 updates=39312 loss=8.58543519973755 q_mean=4.56950309753418 f/c/r=0.02/0.47/0.51 hands/s=358
+[TRAIN][ep=163000] eps=0.100 avg_r=+2.6290 buffer=200000 updates=39562 loss=8.60187004852295 q_mean=4.525178665161133 f/c/r=0.02/0.46/0.51 hands/s=419
+[TRAIN][ep=164000] eps=0.100 avg_r=+2.6795 buffer=200000 updates=39812 loss=8.499569895744324 q_mean=4.550962417602539 f/c/r=0.02/0.47/0.51 hands/s=454
+[TRAIN][ep=165000] eps=0.100 avg_r=+2.6720 buffer=200000 updates=40062 loss=8.702408282279968 q_mean=4.539129588127136 f/c/r=0.02/0.46/0.52 hands/s=333
+[TRAIN][ep=166000] eps=0.100 avg_r=+2.5225 buffer=200000 updates=40312 loss=8.46655963230133 q_mean=4.498578273773194 f/c/r=0.02/0.48/0.50 hands/s=375
+[TRAIN][ep=167000] eps=0.100 avg_r=+2.7385 buffer=200000 updates=40562 loss=8.471781674861909 q_mean=4.465291065216064 f/c/r=0.02/0.46/0.52 hands/s=325
+[TRAIN][ep=168000] eps=0.100 avg_r=+2.5915 buffer=200000 updates=40812 loss=8.537056642532349 q_mean=4.44493372631073 f/c/r=0.02/0.47/0.51 hands/s=305
+[TRAIN][ep=169000] eps=0.100 avg_r=+2.3495 buffer=200000 updates=41062 loss=8.77899217224121 q_mean=4.448290086746216 f/c/r=0.02/0.46/0.52 hands/s=341
+[EVAL][ep=170000] opponent=random mean=+3.1098 unit/hand var=36.9061 win_rate=0.904
+[TRAIN][ep=170000] eps=0.100 avg_r=+2.8880 buffer=200000 updates=41312 loss=8.710379283905029 q_mean=4.4792945146560665 f/c/r=0.02/0.46/0.51 hands/s=141
+[TRAIN][ep=171000] eps=0.100 avg_r=+2.5785 buffer=200000 updates=41562 loss=8.56726929473877 q_mean=4.421464867591858 f/c/r=0.02/0.44/0.54 hands/s=369
+[TRAIN][ep=172000] eps=0.100 avg_r=+2.6550 buffer=200000 updates=41812 loss=9.179350364685058 q_mean=4.4496728134155275 f/c/r=0.03/0.45/0.52 hands/s=399
+[TRAIN][ep=173000] eps=0.100 avg_r=+2.4505 buffer=200000 updates=42062 loss=8.72486324930191 q_mean=4.448639603614807 f/c/r=0.03/0.45/0.53 hands/s=403
+[TRAIN][ep=174000] eps=0.100 avg_r=+2.4130 buffer=200000 updates=42312 loss=8.70189209842682 q_mean=4.3483336029052735 f/c/r=0.02/0.42/0.56 hands/s=430
+[TRAIN][ep=175000] eps=0.100 avg_r=+2.5210 buffer=200000 updates=42562 loss=8.515242692947387 q_mean=4.374368907928467 f/c/r=0.03/0.44/0.53 hands/s=406
+[TRAIN][ep=176000] eps=0.100 avg_r=+3.0085 buffer=200000 updates=42812 loss=8.321697063446045 q_mean=4.4000851440429685 f/c/r=0.02/0.43/0.55 hands/s=423
+[TRAIN][ep=177000] eps=0.100 avg_r=+2.6460 buffer=200000 updates=43062 loss=8.574062155246734 q_mean=4.375281657218933 f/c/r=0.02/0.44/0.53 hands/s=404
+[TRAIN][ep=178000] eps=0.100 avg_r=+2.6055 buffer=200000 updates=43312 loss=8.790162261962891 q_mean=4.4116927375793455 f/c/r=0.02/0.44/0.54 hands/s=422
+[TRAIN][ep=179000] eps=0.100 avg_r=+2.7900 buffer=200000 updates=43562 loss=9.11873503112793 q_mean=4.417111284255982 f/c/r=0.02/0.42/0.56 hands/s=387
+[EVAL][ep=180000] opponent=random mean=+3.1240 unit/hand var=36.6026 win_rate=0.908
+[TRAIN][ep=180000] eps=0.100 avg_r=+2.4350 buffer=200000 updates=43812 loss=8.42543970298767 q_mean=4.367522557258606 f/c/r=0.03/0.44/0.53 hands/s=143
+[TRAIN][ep=181000] eps=0.100 avg_r=+2.7670 buffer=200000 updates=44062 loss=8.75383055305481 q_mean=4.41011321258545 f/c/r=0.02/0.42/0.55 hands/s=269
+[TRAIN][ep=182000] eps=0.100 avg_r=+2.9175 buffer=200000 updates=44312 loss=8.716886756896972 q_mean=4.391749432563782 f/c/r=0.02/0.40/0.58 hands/s=310
+[TRAIN][ep=183000] eps=0.100 avg_r=+2.6545 buffer=200000 updates=44562 loss=9.129050374984741 q_mean=4.3763187894821165 f/c/r=0.02/0.44/0.54 hands/s=282
+[TRAIN][ep=184000] eps=0.100 avg_r=+2.7595 buffer=200000 updates=44812 loss=9.054535915374755 q_mean=4.341686728477478 f/c/r=0.02/0.44/0.54 hands/s=301
+[TRAIN][ep=185000] eps=0.100 avg_r=+2.7145 buffer=200000 updates=45062 loss=8.979448516845704 q_mean=4.363772420883179 f/c/r=0.02/0.43/0.55 hands/s=334
+[TRAIN][ep=186000] eps=0.100 avg_r=+2.5655 buffer=200000 updates=45312 loss=8.636085700035094 q_mean=4.336335205078125 f/c/r=0.02/0.42/0.56 hands/s=379
+[TRAIN][ep=187000] eps=0.100 avg_r=+2.7865 buffer=200000 updates=45562 loss=8.622595464706421 q_mean=4.287426549911499 f/c/r=0.03/0.41/0.57 hands/s=411
+[TRAIN][ep=188000] eps=0.100 avg_r=+2.8135 buffer=200000 updates=45812 loss=8.648515694618226 q_mean=4.295185509681701 f/c/r=0.02/0.42/0.56 hands/s=409
+[TRAIN][ep=189000] eps=0.100 avg_r=+2.6705 buffer=200000 updates=46062 loss=8.560906198978424 q_mean=4.265796455383301 f/c/r=0.02/0.42/0.56 hands/s=379
+[EVAL][ep=190000] opponent=random mean=+3.3470 unit/hand var=35.8441 win_rate=0.912
+[TRAIN][ep=190000] eps=0.100 avg_r=+2.7115 buffer=200000 updates=46312 loss=8.53833283519745 q_mean=4.315551828384399 f/c/r=0.03/0.43/0.55 hands/s=187
+[TRAIN][ep=191000] eps=0.100 avg_r=+2.7450 buffer=200000 updates=46562 loss=8.656142424583434 q_mean=4.304207671165466 f/c/r=0.02/0.42/0.56 hands/s=393
+[TRAIN][ep=192000] eps=0.100 avg_r=+2.9355 buffer=200000 updates=46812 loss=8.735944075584412 q_mean=4.291556039810181 f/c/r=0.02/0.43/0.55 hands/s=359
+[TRAIN][ep=193000] eps=0.100 avg_r=+2.6835 buffer=200000 updates=47062 loss=8.584871277809142 q_mean=4.36801013469696 f/c/r=0.02/0.43/0.55 hands/s=352
+[TRAIN][ep=194000] eps=0.100 avg_r=+2.4735 buffer=200000 updates=47312 loss=8.338314764022828 q_mean=4.480656016349792 f/c/r=0.02/0.43/0.55 hands/s=385
+[TRAIN][ep=195000] eps=0.100 avg_r=+2.6705 buffer=200000 updates=47562 loss=8.691082460403443 q_mean=4.477368531227111 f/c/r=0.02/0.43/0.55 hands/s=395
+[TRAIN][ep=196000] eps=0.100 avg_r=+2.6255 buffer=200000 updates=47812 loss=8.768628746986389 q_mean=4.420119618415833 f/c/r=0.02/0.42/0.56 hands/s=381
+[TRAIN][ep=197000] eps=0.100 avg_r=+2.8615 buffer=200000 updates=48062 loss=8.317943071365356 q_mean=4.479856324195862 f/c/r=0.02/0.45/0.53 hands/s=374
+[TRAIN][ep=198000] eps=0.100 avg_r=+2.4375 buffer=200000 updates=48312 loss=8.518208117485047 q_mean=4.476456617355347 f/c/r=0.02/0.45/0.53 hands/s=371
+[TRAIN][ep=199000] eps=0.100 avg_r=+2.3480 buffer=200000 updates=48562 loss=8.653371024131776 q_mean=4.484223254203797 f/c/r=0.03/0.44/0.54 hands/s=369
+[EVAL][ep=200000] opponent=random mean=+3.4327 unit/hand var=37.9749 win_rate=0.907
+[TRAIN][ep=200000] eps=0.100 avg_r=+2.6610 buffer=200000 updates=48812 loss=8.331569416999816 q_mean=4.472957253456116 f/c/r=0.02/0.46/0.52 hands/s=181
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep200000.pt
+[TRAIN][ep=201000] eps=0.100 avg_r=+2.5685 buffer=200000 updates=49062 loss=8.40080341053009 q_mean=4.5108969650268556 f/c/r=0.03/0.46/0.51 hands/s=365
+[TRAIN][ep=202000] eps=0.100 avg_r=+2.7010 buffer=200000 updates=49312 loss=8.778605147361755 q_mean=4.616292850494385 f/c/r=0.02/0.47/0.51 hands/s=383
+[TRAIN][ep=203000] eps=0.100 avg_r=+2.7515 buffer=200000 updates=49562 loss=8.502889548301697 q_mean=4.570161758422851 f/c/r=0.02/0.45/0.53 hands/s=355
+[TRAIN][ep=204000] eps=0.100 avg_r=+2.2805 buffer=200000 updates=49812 loss=8.807225381851197 q_mean=4.585172824859619 f/c/r=0.02/0.46/0.52 hands/s=356
+[TRAIN][ep=205000] eps=0.100 avg_r=+2.7990 buffer=200000 updates=50062 loss=8.918928981781006 q_mean=4.511876978874207 f/c/r=0.02/0.44/0.54 hands/s=350
+[TRAIN][ep=206000] eps=0.100 avg_r=+2.7945 buffer=200000 updates=50312 loss=8.686729860305785 q_mean=4.446641674041748 f/c/r=0.02/0.44/0.53 hands/s=337
+[TRAIN][ep=207000] eps=0.100 avg_r=+2.6635 buffer=200000 updates=50562 loss=8.714631615638734 q_mean=4.45214981842041 f/c/r=0.02/0.45/0.53 hands/s=363
+[TRAIN][ep=208000] eps=0.100 avg_r=+2.8775 buffer=200000 updates=50812 loss=8.663714171409607 q_mean=4.457251691818238 f/c/r=0.02/0.43/0.55 hands/s=362
+[TRAIN][ep=209000] eps=0.100 avg_r=+2.5685 buffer=200000 updates=51062 loss=8.537652687072754 q_mean=4.531925834655762 f/c/r=0.02/0.45/0.53 hands/s=356
+[EVAL][ep=210000] opponent=random mean=+3.3820 unit/hand var=34.1903 win_rate=0.919
+[TRAIN][ep=210000] eps=0.100 avg_r=+2.3860 buffer=200000 updates=51312 loss=8.612205841064453 q_mean=4.500854886054992 f/c/r=0.03/0.43/0.55 hands/s=177
+[TRAIN][ep=211000] eps=0.100 avg_r=+2.5535 buffer=200000 updates=51562 loss=9.11825521850586 q_mean=4.476788540840149 f/c/r=0.02/0.43/0.55 hands/s=324
+[TRAIN][ep=212000] eps=0.100 avg_r=+2.7715 buffer=200000 updates=51812 loss=8.783363300323487 q_mean=4.497708094596863 f/c/r=0.02/0.40/0.58 hands/s=327
+[TRAIN][ep=213000] eps=0.100 avg_r=+2.9560 buffer=200000 updates=52062 loss=8.705982384681702 q_mean=4.525577479362488 f/c/r=0.02/0.43/0.55 hands/s=324
+[TRAIN][ep=214000] eps=0.100 avg_r=+2.7335 buffer=200000 updates=52312 loss=8.69268898677826 q_mean=4.4342603578567505 f/c/r=0.02/0.39/0.59 hands/s=348
+[TRAIN][ep=215000] eps=0.100 avg_r=+2.8305 buffer=200000 updates=52562 loss=8.935630742073059 q_mean=4.382166385650635 f/c/r=0.02/0.40/0.58 hands/s=343
+[TRAIN][ep=216000] eps=0.100 avg_r=+3.0615 buffer=200000 updates=52812 loss=8.775340738296508 q_mean=4.430184344291687 f/c/r=0.02/0.42/0.56 hands/s=308
+[TRAIN][ep=217000] eps=0.100 avg_r=+2.9440 buffer=200000 updates=53062 loss=8.891112212657928 q_mean=4.415151847839356 f/c/r=0.02/0.41/0.57 hands/s=314
+[TRAIN][ep=218000] eps=0.100 avg_r=+2.6935 buffer=200000 updates=53312 loss=9.170595058441162 q_mean=4.453970986366272 f/c/r=0.02/0.44/0.54 hands/s=340
+[TRAIN][ep=219000] eps=0.100 avg_r=+2.9830 buffer=200000 updates=53562 loss=8.749024084091186 q_mean=4.452053693771362 f/c/r=0.02/0.44/0.55 hands/s=306
+[EVAL][ep=220000] opponent=random mean=+3.0830 unit/hand var=35.8526 win_rate=0.906
+[TRAIN][ep=220000] eps=0.100 avg_r=+2.8660 buffer=200000 updates=53812 loss=8.76088871383667 q_mean=4.473565428733826 f/c/r=0.02/0.44/0.54 hands/s=165
+[TRAIN][ep=221000] eps=0.100 avg_r=+2.5955 buffer=200000 updates=54062 loss=8.865158458709717 q_mean=4.441470319747925 f/c/r=0.02/0.44/0.53 hands/s=354
+[TRAIN][ep=222000] eps=0.100 avg_r=+2.5870 buffer=200000 updates=54312 loss=8.877810662269592 q_mean=4.4838848466873165 f/c/r=0.02/0.46/0.52 hands/s=391
+[TRAIN][ep=223000] eps=0.100 avg_r=+2.3290 buffer=200000 updates=54562 loss=8.820826181411743 q_mean=4.463649574279785 f/c/r=0.02/0.46/0.52 hands/s=259
+[TRAIN][ep=224000] eps=0.100 avg_r=+2.9985 buffer=200000 updates=54812 loss=8.811614694595336 q_mean=4.507512818336487 f/c/r=0.02/0.46/0.52 hands/s=180
+[TRAIN][ep=225000] eps=0.100 avg_r=+2.3835 buffer=200000 updates=55062 loss=8.971087520599365 q_mean=4.443653722763061 f/c/r=0.03/0.45/0.52 hands/s=137
+[TRAIN][ep=226000] eps=0.100 avg_r=+2.4485 buffer=200000 updates=55312 loss=8.84961580657959 q_mean=4.534610286712646 f/c/r=0.02/0.45/0.52 hands/s=152
+[TRAIN][ep=227000] eps=0.100 avg_r=+2.7435 buffer=200000 updates=55562 loss=8.940795910835266 q_mean=4.547234306335449 f/c/r=0.02/0.44/0.54 hands/s=162
+[TRAIN][ep=228000] eps=0.100 avg_r=+2.6130 buffer=200000 updates=55812 loss=8.891100195884704 q_mean=4.527406257629394 f/c/r=0.02/0.45/0.53 hands/s=158
+[TRAIN][ep=229000] eps=0.100 avg_r=+2.6335 buffer=200000 updates=56062 loss=9.006640224456786 q_mean=4.526554798126221 f/c/r=0.02/0.45/0.53 hands/s=246
+[EVAL][ep=230000] opponent=random mean=+3.2510 unit/hand var=37.1870 win_rate=0.916
+[TRAIN][ep=230000] eps=0.100 avg_r=+2.7205 buffer=200000 updates=56312 loss=9.280505906581878 q_mean=4.607165416717529 f/c/r=0.02/0.43/0.55 hands/s=171
+[TRAIN][ep=231000] eps=0.100 avg_r=+2.5120 buffer=200000 updates=56562 loss=9.20249423122406 q_mean=4.596674813270569 f/c/r=0.02/0.46/0.52 hands/s=333
+[TRAIN][ep=232000] eps=0.100 avg_r=+3.0560 buffer=200000 updates=56812 loss=8.810567447662354 q_mean=4.602646228790284 f/c/r=0.02/0.44/0.53 hands/s=357
+[TRAIN][ep=233000] eps=0.100 avg_r=+2.3920 buffer=200000 updates=57062 loss=9.087494181632996 q_mean=4.516923788070678 f/c/r=0.02/0.45/0.53 hands/s=346
+[TRAIN][ep=234000] eps=0.100 avg_r=+2.4355 buffer=200000 updates=57312 loss=8.738499747276306 q_mean=4.323468414306641 f/c/r=0.03/0.43/0.54 hands/s=338
+[TRAIN][ep=235000] eps=0.100 avg_r=+2.7280 buffer=200000 updates=57562 loss=8.900157132148742 q_mean=4.267961470603943 f/c/r=0.02/0.42/0.56 hands/s=352
+[TRAIN][ep=236000] eps=0.100 avg_r=+2.7995 buffer=200000 updates=57812 loss=8.720093228340149 q_mean=4.296823079109192 f/c/r=0.02/0.41/0.57 hands/s=349
+[TRAIN][ep=237000] eps=0.100 avg_r=+2.5835 buffer=200000 updates=58062 loss=8.708167708396912 q_mean=4.30170975780487 f/c/r=0.02/0.42/0.55 hands/s=338
+[TRAIN][ep=238000] eps=0.100 avg_r=+2.9010 buffer=200000 updates=58312 loss=8.48843852519989 q_mean=4.331288405418396 f/c/r=0.02/0.38/0.60 hands/s=373
+[TRAIN][ep=239000] eps=0.100 avg_r=+2.5340 buffer=200000 updates=58562 loss=8.729466300010682 q_mean=4.27393394947052 f/c/r=0.02/0.37/0.60 hands/s=336
+[EVAL][ep=240000] opponent=random mean=+3.4108 unit/hand var=32.6269 win_rate=0.934
+[TRAIN][ep=240000] eps=0.100 avg_r=+2.9385 buffer=200000 updates=58812 loss=8.222626852035523 q_mean=4.339431391716003 f/c/r=0.02/0.38/0.60 hands/s=165
+[TRAIN][ep=241000] eps=0.100 avg_r=+3.2260 buffer=200000 updates=59062 loss=8.725976017951965 q_mean=4.2772993469238285 f/c/r=0.02/0.38/0.60 hands/s=323
+[TRAIN][ep=242000] eps=0.100 avg_r=+2.5195 buffer=200000 updates=59312 loss=8.579676562786103 q_mean=4.285076753616333 f/c/r=0.02/0.36/0.62 hands/s=290
+[TRAIN][ep=243000] eps=0.100 avg_r=+2.4420 buffer=200000 updates=59562 loss=8.428686205863952 q_mean=4.30490378665924 f/c/r=0.03/0.39/0.58 hands/s=341
+[TRAIN][ep=244000] eps=0.100 avg_r=+2.8060 buffer=200000 updates=59812 loss=8.593159448623657 q_mean=4.3064065275192265 f/c/r=0.03/0.39/0.58 hands/s=291
+[TRAIN][ep=245000] eps=0.100 avg_r=+2.6955 buffer=200000 updates=60062 loss=8.565256635665893 q_mean=4.296035647392273 f/c/r=0.02/0.38/0.60 hands/s=291
+[TRAIN][ep=246000] eps=0.100 avg_r=+2.6120 buffer=200000 updates=60312 loss=8.971647413253784 q_mean=4.264046727180481 f/c/r=0.02/0.42/0.56 hands/s=309
+[TRAIN][ep=247000] eps=0.100 avg_r=+2.4805 buffer=200000 updates=60562 loss=8.819373567581177 q_mean=4.253633979797363 f/c/r=0.03/0.40/0.57 hands/s=322
+[TRAIN][ep=248000] eps=0.100 avg_r=+2.3855 buffer=200000 updates=60812 loss=8.565049649238587 q_mean=4.2567555532455446 f/c/r=0.02/0.39/0.59 hands/s=317
+[TRAIN][ep=249000] eps=0.100 avg_r=+2.6090 buffer=200000 updates=61062 loss=8.609691488265991 q_mean=4.306864396095276 f/c/r=0.02/0.39/0.58 hands/s=402
+[EVAL][ep=250000] opponent=random mean=+3.3805 unit/hand var=35.8215 win_rate=0.922
+[TRAIN][ep=250000] eps=0.100 avg_r=+2.9360 buffer=200000 updates=61312 loss=8.977567930221557 q_mean=4.3254795217514035 f/c/r=0.02/0.39/0.59 hands/s=189
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep250000.pt
+[TRAIN][ep=251000] eps=0.100 avg_r=+2.6750 buffer=200000 updates=61562 loss=9.009831159591675 q_mean=4.35181664276123 f/c/r=0.03/0.38/0.59 hands/s=375
+[TRAIN][ep=252000] eps=0.100 avg_r=+2.7800 buffer=200000 updates=61812 loss=8.85223798084259 q_mean=4.335868866920471 f/c/r=0.02/0.37/0.61 hands/s=354
+[TRAIN][ep=253000] eps=0.100 avg_r=+2.4835 buffer=200000 updates=62062 loss=8.874329725265502 q_mean=4.337097228050232 f/c/r=0.03/0.39/0.58 hands/s=431
+[TRAIN][ep=254000] eps=0.100 avg_r=+2.9280 buffer=200000 updates=62312 loss=9.123642206192017 q_mean=4.385947117805481 f/c/r=0.02/0.38/0.60 hands/s=382
+[TRAIN][ep=255000] eps=0.100 avg_r=+2.9095 buffer=200000 updates=62562 loss=8.498579936981201 q_mean=4.380668753623962 f/c/r=0.03/0.37/0.60 hands/s=373
+[TRAIN][ep=256000] eps=0.100 avg_r=+2.7485 buffer=200000 updates=62812 loss=8.67792200565338 q_mean=4.371072222709656 f/c/r=0.02/0.37/0.61 hands/s=398
+[TRAIN][ep=257000] eps=0.100 avg_r=+2.6065 buffer=200000 updates=63062 loss=8.890853678703309 q_mean=4.329144961357117 f/c/r=0.02/0.38/0.60 hands/s=365
+[TRAIN][ep=258000] eps=0.100 avg_r=+2.6520 buffer=200000 updates=63312 loss=8.740868154525756 q_mean=4.294219163894653 f/c/r=0.02/0.36/0.62 hands/s=281
+[TRAIN][ep=259000] eps=0.100 avg_r=+2.6085 buffer=200000 updates=63562 loss=8.780442131996155 q_mean=4.2962980260849 f/c/r=0.02/0.36/0.62 hands/s=239
+[EVAL][ep=260000] opponent=random mean=+3.3165 unit/hand var=34.3078 win_rate=0.932
+[TRAIN][ep=260000] eps=0.100 avg_r=+2.9800 buffer=200000 updates=63812 loss=8.742457178115846 q_mean=4.306128674507141 f/c/r=0.02/0.35/0.63 hands/s=137
+[TRAIN][ep=261000] eps=0.100 avg_r=+2.7060 buffer=200000 updates=64062 loss=8.976108039855957 q_mean=4.276015683174133 f/c/r=0.02/0.38/0.60 hands/s=338
+[TRAIN][ep=262000] eps=0.100 avg_r=+2.7225 buffer=200000 updates=64312 loss=8.599715428352356 q_mean=4.208294021606445 f/c/r=0.02/0.32/0.66 hands/s=375
+[TRAIN][ep=263000] eps=0.100 avg_r=+2.7980 buffer=200000 updates=64562 loss=9.094492161750793 q_mean=4.134078800201416 f/c/r=0.02/0.36/0.62 hands/s=303
+[TRAIN][ep=264000] eps=0.100 avg_r=+2.9005 buffer=200000 updates=64812 loss=8.69186157989502 q_mean=4.201923279762268 f/c/r=0.02/0.34/0.64 hands/s=340
+[TRAIN][ep=265000] eps=0.100 avg_r=+2.8390 buffer=200000 updates=65062 loss=8.965856367111206 q_mean=4.109123244285583 f/c/r=0.02/0.33/0.65 hands/s=404
+[TRAIN][ep=266000] eps=0.100 avg_r=+2.6695 buffer=200000 updates=65312 loss=8.958116250991822 q_mean=3.8951726579666137 f/c/r=0.02/0.35/0.63 hands/s=411
+[TRAIN][ep=267000] eps=0.100 avg_r=+2.4250 buffer=200000 updates=65562 loss=8.79183068561554 q_mean=3.9012632493972776 f/c/r=0.02/0.35/0.63 hands/s=405
+[TRAIN][ep=268000] eps=0.100 avg_r=+2.8790 buffer=200000 updates=65812 loss=8.853497089385986 q_mean=3.920878995895386 f/c/r=0.02/0.33/0.65 hands/s=397
+[TRAIN][ep=269000] eps=0.100 avg_r=+2.6755 buffer=200000 updates=66062 loss=8.251049669265747 q_mean=3.9766603145599366 f/c/r=0.02/0.34/0.63 hands/s=362
+[EVAL][ep=270000] opponent=random mean=+3.4205 unit/hand var=32.5347 win_rate=0.940
+[TRAIN][ep=270000] eps=0.100 avg_r=+2.7140 buffer=200000 updates=66312 loss=8.69897584247589 q_mean=4.028855397224426 f/c/r=0.03/0.37/0.60 hands/s=158
+[TRAIN][ep=271000] eps=0.100 avg_r=+2.6205 buffer=200000 updates=66562 loss=8.51949622631073 q_mean=4.046237287521362 f/c/r=0.02/0.34/0.64 hands/s=379
+[TRAIN][ep=272000] eps=0.100 avg_r=+2.5760 buffer=200000 updates=66812 loss=8.429607966423035 q_mean=4.029919618606567 f/c/r=0.02/0.35/0.62 hands/s=398
+[TRAIN][ep=273000] eps=0.100 avg_r=+2.3745 buffer=200000 updates=67062 loss=8.45672701072693 q_mean=4.05923295879364 f/c/r=0.02/0.34/0.64 hands/s=356
+[TRAIN][ep=274000] eps=0.100 avg_r=+2.4435 buffer=200000 updates=67312 loss=8.807296064376832 q_mean=3.9937052927017214 f/c/r=0.03/0.35/0.62 hands/s=393
+[TRAIN][ep=275000] eps=0.100 avg_r=+2.6275 buffer=200000 updates=67562 loss=8.774495059013367 q_mean=3.984477303504944 f/c/r=0.02/0.35/0.63 hands/s=396
+[TRAIN][ep=276000] eps=0.100 avg_r=+2.5925 buffer=200000 updates=67812 loss=8.674767225265503 q_mean=4.0010943593978885 f/c/r=0.03/0.35/0.62 hands/s=381
+[TRAIN][ep=277000] eps=0.100 avg_r=+2.7630 buffer=200000 updates=68062 loss=8.450363202095032 q_mean=4.013935303688049 f/c/r=0.02/0.35/0.63 hands/s=384
+[TRAIN][ep=278000] eps=0.100 avg_r=+2.6520 buffer=200000 updates=68312 loss=8.654336003303527 q_mean=4.100646101951599 f/c/r=0.02/0.36/0.62 hands/s=386
+[TRAIN][ep=279000] eps=0.100 avg_r=+2.8260 buffer=200000 updates=68562 loss=8.80792784500122 q_mean=4.118888382911682 f/c/r=0.02/0.35/0.63 hands/s=382
+[EVAL][ep=280000] opponent=random mean=+3.3340 unit/hand var=31.4619 win_rate=0.948
+[TRAIN][ep=280000] eps=0.100 avg_r=+2.5750 buffer=200000 updates=68812 loss=8.751797813415527 q_mean=4.112394508361817 f/c/r=0.02/0.32/0.65 hands/s=197
+[TRAIN][ep=281000] eps=0.100 avg_r=+2.7905 buffer=200000 updates=69062 loss=8.378655479431153 q_mean=4.145265387535095 f/c/r=0.02/0.33/0.65 hands/s=399
+[TRAIN][ep=282000] eps=0.100 avg_r=+2.7200 buffer=200000 updates=69312 loss=8.497468091011047 q_mean=4.2976847229003905 f/c/r=0.02/0.38/0.60 hands/s=405
+[TRAIN][ep=283000] eps=0.100 avg_r=+2.5295 buffer=200000 updates=69562 loss=8.87303369998932 q_mean=4.322348938941955 f/c/r=0.02/0.39/0.59 hands/s=377
+[TRAIN][ep=284000] eps=0.100 avg_r=+2.5880 buffer=200000 updates=69812 loss=8.355090672492981 q_mean=4.307696695327759 f/c/r=0.02/0.38/0.60 hands/s=395
+[TRAIN][ep=285000] eps=0.100 avg_r=+2.8875 buffer=200000 updates=70062 loss=8.533003737449645 q_mean=4.32020728302002 f/c/r=0.02/0.39/0.59 hands/s=371
+[TRAIN][ep=286000] eps=0.100 avg_r=+2.8585 buffer=200000 updates=70312 loss=9.231810974121094 q_mean=4.474556313514709 f/c/r=0.02/0.39/0.58 hands/s=385
+[TRAIN][ep=287000] eps=0.100 avg_r=+2.5945 buffer=200000 updates=70562 loss=8.452685196876526 q_mean=4.476623639106751 f/c/r=0.02/0.40/0.58 hands/s=355
+[TRAIN][ep=288000] eps=0.100 avg_r=+2.6020 buffer=200000 updates=70812 loss=9.120328992843628 q_mean=4.458009989738464 f/c/r=0.02/0.40/0.58 hands/s=319
+[TRAIN][ep=289000] eps=0.100 avg_r=+3.0055 buffer=200000 updates=71062 loss=8.859659664154053 q_mean=4.521222579956055 f/c/r=0.02/0.42/0.56 hands/s=288
+[EVAL][ep=290000] opponent=random mean=+3.2212 unit/hand var=38.1062 win_rate=0.908
+[TRAIN][ep=290000] eps=0.100 avg_r=+2.6305 buffer=200000 updates=71312 loss=8.509153586387635 q_mean=4.619605522155762 f/c/r=0.02/0.42/0.55 hands/s=122
+[TRAIN][ep=291000] eps=0.100 avg_r=+2.6130 buffer=200000 updates=71562 loss=9.23482963848114 q_mean=4.606267990112305 f/c/r=0.02/0.43/0.55 hands/s=247
+[TRAIN][ep=292000] eps=0.100 avg_r=+2.3805 buffer=200000 updates=71812 loss=8.865777695655822 q_mean=4.616021602630616 f/c/r=0.02/0.41/0.57 hands/s=234
+[TRAIN][ep=293000] eps=0.100 avg_r=+2.7950 buffer=200000 updates=72062 loss=9.61605313205719 q_mean=4.552512293815613 f/c/r=0.02/0.41/0.57 hands/s=268
+[TRAIN][ep=294000] eps=0.100 avg_r=+2.5925 buffer=200000 updates=72312 loss=8.764165607452393 q_mean=4.568204927444458 f/c/r=0.02/0.45/0.53 hands/s=286
+[TRAIN][ep=295000] eps=0.100 avg_r=+2.6145 buffer=200000 updates=72562 loss=8.838456698417664 q_mean=4.574075839996338 f/c/r=0.02/0.42/0.56 hands/s=290
+[TRAIN][ep=296000] eps=0.100 avg_r=+2.7200 buffer=200000 updates=72812 loss=8.934601739883423 q_mean=4.618436678886414 f/c/r=0.02/0.41/0.57 hands/s=307
+[TRAIN][ep=297000] eps=0.100 avg_r=+2.5660 buffer=200000 updates=73062 loss=8.824830559730529 q_mean=4.550353009223938 f/c/r=0.02/0.41/0.57 hands/s=295
+[TRAIN][ep=298000] eps=0.100 avg_r=+2.6730 buffer=200000 updates=73312 loss=8.751957016944885 q_mean=4.4895739803314205 f/c/r=0.02/0.41/0.56 hands/s=282
+[TRAIN][ep=299000] eps=0.100 avg_r=+2.6060 buffer=200000 updates=73562 loss=8.72569254875183 q_mean=4.478823985099792 f/c/r=0.02/0.41/0.57 hands/s=282
+[EVAL][ep=300000] opponent=random mean=+3.1935 unit/hand var=33.9883 win_rate=0.920
+[TRAIN][ep=300000] eps=0.100 avg_r=+2.5280 buffer=200000 updates=73812 loss=9.226882418632508 q_mean=4.458255456924438 f/c/r=0.02/0.39/0.59 hands/s=112
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep300000.pt
+[TRAIN][ep=301000] eps=0.100 avg_r=+2.8010 buffer=200000 updates=74062 loss=8.891725975990296 q_mean=4.484123737335205 f/c/r=0.02/0.40/0.58 hands/s=242
+[TRAIN][ep=302000] eps=0.100 avg_r=+2.7250 buffer=200000 updates=74312 loss=9.085383431434632 q_mean=4.400459177970887 f/c/r=0.03/0.41/0.57 hands/s=189
+[TRAIN][ep=303000] eps=0.100 avg_r=+2.3065 buffer=200000 updates=74562 loss=8.82098996925354 q_mean=4.4517610063552855 f/c/r=0.02/0.40/0.58 hands/s=254
+[TRAIN][ep=304000] eps=0.100 avg_r=+2.6655 buffer=200000 updates=74812 loss=8.67044533252716 q_mean=4.406923629760742 f/c/r=0.02/0.38/0.60 hands/s=295
+[TRAIN][ep=305000] eps=0.100 avg_r=+2.7140 buffer=200000 updates=75062 loss=8.82927980709076 q_mean=4.445001197814942 f/c/r=0.03/0.39/0.59 hands/s=256
+[TRAIN][ep=306000] eps=0.100 avg_r=+3.0200 buffer=200000 updates=75312 loss=8.269303221702575 q_mean=4.333409072875977 f/c/r=0.02/0.38/0.60 hands/s=251
+[TRAIN][ep=307000] eps=0.100 avg_r=+2.5890 buffer=200000 updates=75562 loss=8.865360314369202 q_mean=4.275851622581482 f/c/r=0.02/0.38/0.59 hands/s=225
+[TRAIN][ep=308000] eps=0.100 avg_r=+2.7075 buffer=200000 updates=75812 loss=8.592705318450928 q_mean=4.289295093536377 f/c/r=0.02/0.37/0.61 hands/s=288
+[TRAIN][ep=309000] eps=0.100 avg_r=+3.0690 buffer=200000 updates=76062 loss=8.84106539440155 q_mean=4.262552788734436 f/c/r=0.02/0.37/0.61 hands/s=300
+[EVAL][ep=310000] opponent=random mean=+3.3895 unit/hand var=33.6720 win_rate=0.937
+[TRAIN][ep=310000] eps=0.100 avg_r=+2.7565 buffer=200000 updates=76312 loss=8.545524425506592 q_mean=4.217937030792236 f/c/r=0.02/0.36/0.62 hands/s=154
+[TRAIN][ep=311000] eps=0.100 avg_r=+2.7850 buffer=200000 updates=76562 loss=8.839128336906434 q_mean=4.181469409942627 f/c/r=0.02/0.37/0.61 hands/s=284
+[TRAIN][ep=312000] eps=0.100 avg_r=+2.9820 buffer=200000 updates=76812 loss=8.536160047531128 q_mean=4.1797494173049925 f/c/r=0.02/0.38/0.61 hands/s=297
+[TRAIN][ep=313000] eps=0.100 avg_r=+2.6965 buffer=200000 updates=77062 loss=8.372626237869262 q_mean=4.197550072669983 f/c/r=0.02/0.39/0.59 hands/s=352
+[TRAIN][ep=314000] eps=0.100 avg_r=+2.7785 buffer=200000 updates=77312 loss=8.6085523519516 q_mean=4.1995082912445065 f/c/r=0.02/0.38/0.60 hands/s=347
+[TRAIN][ep=315000] eps=0.100 avg_r=+2.7930 buffer=200000 updates=77562 loss=8.28306048297882 q_mean=4.205451957702636 f/c/r=0.02/0.39/0.59 hands/s=382
+[TRAIN][ep=316000] eps=0.100 avg_r=+2.6765 buffer=200000 updates=77812 loss=8.308918866157532 q_mean=4.156248209953308 f/c/r=0.02/0.38/0.60 hands/s=376
+[TRAIN][ep=317000] eps=0.100 avg_r=+2.8980 buffer=200000 updates=78062 loss=9.290840552330017 q_mean=4.137975355148315 f/c/r=0.02/0.37/0.61 hands/s=360
+[TRAIN][ep=318000] eps=0.100 avg_r=+2.7375 buffer=200000 updates=78312 loss=8.499194982528687 q_mean=4.139445413589478 f/c/r=0.02/0.37/0.61 hands/s=371
+[TRAIN][ep=319000] eps=0.100 avg_r=+2.8170 buffer=200000 updates=78562 loss=8.574030663490296 q_mean=4.139159476280212 f/c/r=0.03/0.37/0.61 hands/s=443
+[EVAL][ep=320000] opponent=random mean=+3.2665 unit/hand var=32.0762 win_rate=0.933
+[TRAIN][ep=320000] eps=0.100 avg_r=+2.7045 buffer=200000 updates=78812 loss=8.423524012565613 q_mean=4.118792903900147 f/c/r=0.02/0.36/0.62 hands/s=231
+[TRAIN][ep=321000] eps=0.100 avg_r=+2.4555 buffer=200000 updates=79062 loss=8.200977412223816 q_mean=4.184401406288147 f/c/r=0.03/0.35/0.63 hands/s=446
+[TRAIN][ep=322000] eps=0.100 avg_r=+2.6110 buffer=200000 updates=79312 loss=8.659403701782226 q_mean=4.221499015808106 f/c/r=0.03/0.37/0.61 hands/s=434
+[TRAIN][ep=323000] eps=0.100 avg_r=+2.6505 buffer=200000 updates=79562 loss=8.291476350784302 q_mean=4.228858350753784 f/c/r=0.03/0.36/0.61 hands/s=471
+[TRAIN][ep=324000] eps=0.100 avg_r=+2.8340 buffer=200000 updates=79812 loss=8.39145685005188 q_mean=4.264635473251343 f/c/r=0.02/0.38/0.60 hands/s=440
+[TRAIN][ep=325000] eps=0.100 avg_r=+2.5400 buffer=200000 updates=80062 loss=8.380651329040527 q_mean=4.203800667762756 f/c/r=0.02/0.38/0.60 hands/s=428
+[TRAIN][ep=326000] eps=0.100 avg_r=+2.7770 buffer=200000 updates=80312 loss=8.373664986610413 q_mean=4.221012671470642 f/c/r=0.02/0.38/0.60 hands/s=412
+[TRAIN][ep=327000] eps=0.100 avg_r=+2.5690 buffer=200000 updates=80562 loss=8.79839364528656 q_mean=4.286766495704651 f/c/r=0.02/0.39/0.58 hands/s=439
+[TRAIN][ep=328000] eps=0.100 avg_r=+2.7615 buffer=200000 updates=80812 loss=8.432062986373902 q_mean=4.247079856872559 f/c/r=0.02/0.38/0.60 hands/s=438
+[TRAIN][ep=329000] eps=0.100 avg_r=+2.6690 buffer=200000 updates=81062 loss=8.465888224601745 q_mean=4.246659099578857 f/c/r=0.03/0.36/0.61 hands/s=447
+[EVAL][ep=330000] opponent=random mean=+3.1270 unit/hand var=32.4029 win_rate=0.931
+[TRAIN][ep=330000] eps=0.100 avg_r=+2.9250 buffer=200000 updates=81312 loss=8.376611769676208 q_mean=4.339343030929565 f/c/r=0.03/0.38/0.60 hands/s=231
+[TRAIN][ep=331000] eps=0.100 avg_r=+2.6150 buffer=200000 updates=81562 loss=8.658526955604554 q_mean=4.279075006484986 f/c/r=0.02/0.38/0.60 hands/s=435
+[TRAIN][ep=332000] eps=0.100 avg_r=+2.7865 buffer=200000 updates=81812 loss=8.513994786262511 q_mean=4.3515527029037475 f/c/r=0.03/0.36/0.61 hands/s=442
+[TRAIN][ep=333000] eps=0.100 avg_r=+2.8235 buffer=200000 updates=82062 loss=8.880831940650939 q_mean=4.281514036178589 f/c/r=0.02/0.38/0.60 hands/s=426
+[TRAIN][ep=334000] eps=0.100 avg_r=+2.7930 buffer=200000 updates=82312 loss=8.627571166992187 q_mean=4.279657785415649 f/c/r=0.03/0.38/0.60 hands/s=423
+[TRAIN][ep=335000] eps=0.100 avg_r=+2.9400 buffer=200000 updates=82562 loss=9.155943768501281 q_mean=4.239845826148986 f/c/r=0.02/0.39/0.59 hands/s=427
+[TRAIN][ep=336000] eps=0.100 avg_r=+2.8980 buffer=200000 updates=82812 loss=8.755796440124511 q_mean=4.251760932922363 f/c/r=0.02/0.38/0.61 hands/s=422
+[TRAIN][ep=337000] eps=0.100 avg_r=+2.5635 buffer=200000 updates=83062 loss=8.655426672935485 q_mean=4.249155899047851 f/c/r=0.02/0.37/0.61 hands/s=455
+[TRAIN][ep=338000] eps=0.100 avg_r=+3.0065 buffer=200000 updates=83312 loss=8.67839593219757 q_mean=4.3116772270202635 f/c/r=0.02/0.36/0.62 hands/s=433
+[TRAIN][ep=339000] eps=0.100 avg_r=+2.7190 buffer=200000 updates=83562 loss=9.030118125915527 q_mean=4.304654611587525 f/c/r=0.02/0.37/0.61 hands/s=465
+[EVAL][ep=340000] opponent=random mean=+2.9840 unit/hand var=33.5197 win_rate=0.920
+[TRAIN][ep=340000] eps=0.100 avg_r=+2.8840 buffer=200000 updates=83812 loss=8.436331248283386 q_mean=4.291265544891357 f/c/r=0.02/0.37/0.61 hands/s=256
+[TRAIN][ep=341000] eps=0.100 avg_r=+2.4465 buffer=200000 updates=84062 loss=8.15296157360077 q_mean=4.303940765380859 f/c/r=0.02/0.38/0.60 hands/s=404
+[TRAIN][ep=342000] eps=0.100 avg_r=+2.6520 buffer=200000 updates=84312 loss=8.67371774482727 q_mean=4.309849498748779 f/c/r=0.02/0.37/0.60 hands/s=474
+[TRAIN][ep=343000] eps=0.100 avg_r=+2.9230 buffer=200000 updates=84562 loss=8.64560175704956 q_mean=4.315383051872254 f/c/r=0.02/0.37/0.61 hands/s=447
+[TRAIN][ep=344000] eps=0.100 avg_r=+2.5680 buffer=200000 updates=84812 loss=9.161110638618469 q_mean=4.341792009353638 f/c/r=0.02/0.37/0.60 hands/s=444
+[TRAIN][ep=345000] eps=0.100 avg_r=+2.6335 buffer=200000 updates=85062 loss=8.572511900901794 q_mean=4.3483202257156375 f/c/r=0.03/0.37/0.60 hands/s=468
+[TRAIN][ep=346000] eps=0.100 avg_r=+2.5810 buffer=200000 updates=85312 loss=8.832184440612792 q_mean=4.220246360778809 f/c/r=0.02/0.38/0.59 hands/s=491
+[TRAIN][ep=347000] eps=0.100 avg_r=+2.5975 buffer=200000 updates=85562 loss=8.935258228302002 q_mean=4.245969977378845 f/c/r=0.03/0.39/0.59 hands/s=462
+[TRAIN][ep=348000] eps=0.100 avg_r=+2.4870 buffer=200000 updates=85812 loss=8.201682330131531 q_mean=4.262523267745972 f/c/r=0.03/0.38/0.59 hands/s=494
+[TRAIN][ep=349000] eps=0.100 avg_r=+2.7780 buffer=200000 updates=86062 loss=8.744784614562988 q_mean=4.208780970573425 f/c/r=0.02/0.38/0.60 hands/s=415
+[EVAL][ep=350000] opponent=random mean=+3.2088 unit/hand var=34.8523 win_rate=0.919
+[TRAIN][ep=350000] eps=0.100 avg_r=+2.8125 buffer=200000 updates=86312 loss=8.5748020362854 q_mean=4.277665661811828 f/c/r=0.02/0.37/0.60 hands/s=225
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep350000.pt
+[TRAIN][ep=351000] eps=0.100 avg_r=+2.1930 buffer=200000 updates=86562 loss=8.359300755500794 q_mean=4.302539699554443 f/c/r=0.02/0.39/0.59 hands/s=417
+[TRAIN][ep=352000] eps=0.100 avg_r=+2.3885 buffer=200000 updates=86812 loss=8.474120542526245 q_mean=4.27570038318634 f/c/r=0.02/0.38/0.59 hands/s=452
+[TRAIN][ep=353000] eps=0.100 avg_r=+2.8405 buffer=200000 updates=87062 loss=8.371468192100524 q_mean=4.3190451374053955 f/c/r=0.02/0.38/0.59 hands/s=458
+[TRAIN][ep=354000] eps=0.100 avg_r=+2.6645 buffer=200000 updates=87312 loss=8.701371514320373 q_mean=4.287888622283935 f/c/r=0.02/0.40/0.58 hands/s=408
+[TRAIN][ep=355000] eps=0.100 avg_r=+2.8460 buffer=200000 updates=87562 loss=8.208730634689331 q_mean=4.330465831756592 f/c/r=0.02/0.37/0.61 hands/s=386
+[TRAIN][ep=356000] eps=0.100 avg_r=+2.6935 buffer=200000 updates=87812 loss=8.515869173049927 q_mean=4.305220216751098 f/c/r=0.03/0.38/0.60 hands/s=459
+[TRAIN][ep=357000] eps=0.100 avg_r=+2.5930 buffer=200000 updates=88062 loss=8.653217393875122 q_mean=4.290269102096557 f/c/r=0.03/0.40/0.58 hands/s=438
+[TRAIN][ep=358000] eps=0.100 avg_r=+3.0205 buffer=200000 updates=88312 loss=8.615200286865234 q_mean=4.332282976150513 f/c/r=0.02/0.38/0.60 hands/s=490
+[TRAIN][ep=359000] eps=0.100 avg_r=+2.6790 buffer=200000 updates=88562 loss=8.53171234035492 q_mean=4.361821340560913 f/c/r=0.03/0.38/0.59 hands/s=473
+[EVAL][ep=360000] opponent=random mean=+2.9975 unit/hand var=36.2827 win_rate=0.920
+[TRAIN][ep=360000] eps=0.100 avg_r=+2.6905 buffer=200000 updates=88812 loss=8.41712347793579 q_mean=4.362663513183594 f/c/r=0.03/0.38/0.60 hands/s=247
+[TRAIN][ep=361000] eps=0.100 avg_r=+2.8035 buffer=200000 updates=89062 loss=8.767843395233154 q_mean=4.32279877281189 f/c/r=0.02/0.38/0.60 hands/s=479
+[TRAIN][ep=362000] eps=0.100 avg_r=+2.5760 buffer=200000 updates=89312 loss=8.493739659309387 q_mean=4.275279213905335 f/c/r=0.02/0.39/0.59 hands/s=511
+[TRAIN][ep=363000] eps=0.100 avg_r=+2.7620 buffer=200000 updates=89562 loss=9.214672642707825 q_mean=4.258414575576782 f/c/r=0.02/0.38/0.60 hands/s=497
+[TRAIN][ep=364000] eps=0.100 avg_r=+2.6775 buffer=200000 updates=89812 loss=8.928345504760742 q_mean=4.290793445587158 f/c/r=0.03/0.36/0.61 hands/s=526
+[TRAIN][ep=365000] eps=0.100 avg_r=+2.4570 buffer=200000 updates=90062 loss=8.512928340911865 q_mean=4.2800520973205565 f/c/r=0.02/0.38/0.60 hands/s=518
+[TRAIN][ep=366000] eps=0.100 avg_r=+2.4055 buffer=200000 updates=90312 loss=8.501119325637818 q_mean=4.261636940002441 f/c/r=0.03/0.40/0.58 hands/s=515
+[TRAIN][ep=367000] eps=0.100 avg_r=+2.5880 buffer=200000 updates=90562 loss=8.428300705909729 q_mean=4.248234654426574 f/c/r=0.02/0.37/0.61 hands/s=507
+[TRAIN][ep=368000] eps=0.100 avg_r=+2.7595 buffer=200000 updates=90812 loss=8.791755676269531 q_mean=4.226323883056641 f/c/r=0.02/0.37/0.61 hands/s=517
+[TRAIN][ep=369000] eps=0.100 avg_r=+2.6735 buffer=200000 updates=91062 loss=8.493731506347656 q_mean=4.25831183052063 f/c/r=0.03/0.39/0.59 hands/s=487
+[EVAL][ep=370000] opponent=random mean=+3.3650 unit/hand var=34.0283 win_rate=0.931
+[TRAIN][ep=370000] eps=0.100 avg_r=+2.8590 buffer=200000 updates=91312 loss=8.72738948917389 q_mean=4.21572069644928 f/c/r=0.03/0.36/0.61 hands/s=265
+[TRAIN][ep=371000] eps=0.100 avg_r=+2.7910 buffer=200000 updates=91562 loss=8.669515300750733 q_mean=4.243435172080994 f/c/r=0.02/0.36/0.62 hands/s=496
+[TRAIN][ep=372000] eps=0.100 avg_r=+2.8580 buffer=200000 updates=91812 loss=8.603626068115235 q_mean=4.232480501174927 f/c/r=0.02/0.35/0.63 hands/s=524
+[TRAIN][ep=373000] eps=0.100 avg_r=+2.6390 buffer=200000 updates=92062 loss=8.549731552124024 q_mean=4.209734704971313 f/c/r=0.02/0.37/0.60 hands/s=533
+[TRAIN][ep=374000] eps=0.100 avg_r=+2.7735 buffer=200000 updates=92312 loss=8.432072038650512 q_mean=4.245020517349243 f/c/r=0.02/0.35/0.63 hands/s=520
+[TRAIN][ep=375000] eps=0.100 avg_r=+2.8520 buffer=200000 updates=92562 loss=8.130047910690308 q_mean=4.271505563735962 f/c/r=0.02/0.39/0.59 hands/s=498
+[TRAIN][ep=376000] eps=0.100 avg_r=+2.6555 buffer=200000 updates=92812 loss=8.249788173675537 q_mean=4.273889525413513 f/c/r=0.02/0.37/0.61 hands/s=498
+[TRAIN][ep=377000] eps=0.100 avg_r=+2.6055 buffer=200000 updates=93062 loss=8.523866022109985 q_mean=4.300844265937805 f/c/r=0.03/0.37/0.60 hands/s=517
+[TRAIN][ep=378000] eps=0.100 avg_r=+2.5360 buffer=200000 updates=93312 loss=8.379988419532776 q_mean=4.233106905937195 f/c/r=0.02/0.36/0.62 hands/s=519
+[TRAIN][ep=379000] eps=0.100 avg_r=+2.8335 buffer=200000 updates=93562 loss=8.305170272827148 q_mean=4.271733242988587 f/c/r=0.02/0.36/0.62 hands/s=520
+[EVAL][ep=380000] opponent=random mean=+3.3948 unit/hand var=32.6630 win_rate=0.934
+[TRAIN][ep=380000] eps=0.100 avg_r=+2.6695 buffer=200000 updates=93812 loss=8.045587765693664 q_mean=4.25644664478302 f/c/r=0.02/0.35/0.63 hands/s=276
+[TRAIN][ep=381000] eps=0.100 avg_r=+2.4915 buffer=200000 updates=94062 loss=8.178563450813293 q_mean=4.249175357818603 f/c/r=0.02/0.36/0.62 hands/s=500
+[TRAIN][ep=382000] eps=0.100 avg_r=+2.7315 buffer=200000 updates=94312 loss=8.427047608375549 q_mean=4.31253442287445 f/c/r=0.03/0.35/0.62 hands/s=542
+[TRAIN][ep=383000] eps=0.100 avg_r=+2.5205 buffer=200000 updates=94562 loss=8.38904127407074 q_mean=4.333274911880493 f/c/r=0.03/0.39/0.59 hands/s=525
+[TRAIN][ep=384000] eps=0.100 avg_r=+2.6085 buffer=200000 updates=94812 loss=8.294400306701661 q_mean=4.333447911262512 f/c/r=0.02/0.38/0.60 hands/s=524
+[TRAIN][ep=385000] eps=0.100 avg_r=+2.9235 buffer=200000 updates=95062 loss=8.34869291114807 q_mean=4.281898944854737 f/c/r=0.02/0.37/0.61 hands/s=401
+[TRAIN][ep=386000] eps=0.100 avg_r=+2.6100 buffer=200000 updates=95312 loss=8.23463227701187 q_mean=4.257784300804138 f/c/r=0.02/0.39/0.58 hands/s=273
+[TRAIN][ep=387000] eps=0.100 avg_r=+2.7105 buffer=200000 updates=95562 loss=8.225010313034058 q_mean=4.284954029083252 f/c/r=0.02/0.37/0.61 hands/s=473
+[TRAIN][ep=388000] eps=0.100 avg_r=+2.9650 buffer=200000 updates=95812 loss=8.126972897529601 q_mean=4.251689402580261 f/c/r=0.02/0.37/0.61 hands/s=494
+[TRAIN][ep=389000] eps=0.100 avg_r=+2.6090 buffer=200000 updates=96062 loss=8.150493703842162 q_mean=4.251784410476684 f/c/r=0.03/0.37/0.60 hands/s=511
+[EVAL][ep=390000] opponent=random mean=+3.1387 unit/hand var=32.3256 win_rate=0.931
+[TRAIN][ep=390000] eps=0.100 avg_r=+3.0955 buffer=200000 updates=96312 loss=8.392540059089661 q_mean=4.248082390785218 f/c/r=0.02/0.37/0.61 hands/s=276
+[TRAIN][ep=391000] eps=0.100 avg_r=+2.9405 buffer=200000 updates=96562 loss=8.373377700805664 q_mean=4.248254460334778 f/c/r=0.02/0.37/0.61 hands/s=491
+[TRAIN][ep=392000] eps=0.100 avg_r=+2.3605 buffer=200000 updates=96812 loss=8.004889707565308 q_mean=4.238740216255188 f/c/r=0.03/0.38/0.60 hands/s=563
+[TRAIN][ep=393000] eps=0.100 avg_r=+2.4265 buffer=200000 updates=97062 loss=7.990654774665833 q_mean=4.233377351760864 f/c/r=0.02/0.38/0.60 hands/s=495
+[TRAIN][ep=394000] eps=0.100 avg_r=+2.5810 buffer=200000 updates=97312 loss=8.895726654052734 q_mean=4.134606258392334 f/c/r=0.03/0.37/0.61 hands/s=544
+[TRAIN][ep=395000] eps=0.100 avg_r=+2.8080 buffer=200000 updates=97562 loss=8.57735216140747 q_mean=4.150316862106323 f/c/r=0.02/0.36/0.62 hands/s=522
+[TRAIN][ep=396000] eps=0.100 avg_r=+2.5475 buffer=200000 updates=97812 loss=8.735320094108582 q_mean=4.15503940486908 f/c/r=0.02/0.37/0.61 hands/s=519
+[TRAIN][ep=397000] eps=0.100 avg_r=+2.6005 buffer=200000 updates=98062 loss=8.784664315223694 q_mean=4.106586068153382 f/c/r=0.03/0.37/0.60 hands/s=498
+[TRAIN][ep=398000] eps=0.100 avg_r=+2.5830 buffer=200000 updates=98312 loss=7.790732931137085 q_mean=4.185662519454956 f/c/r=0.03/0.37/0.60 hands/s=533
+[TRAIN][ep=399000] eps=0.100 avg_r=+2.9105 buffer=200000 updates=98562 loss=8.328471242904664 q_mean=4.117553162574768 f/c/r=0.02/0.38/0.59 hands/s=479
+[EVAL][ep=400000] opponent=random mean=+3.3010 unit/hand var=35.1901 win_rate=0.923
+[TRAIN][ep=400000] eps=0.100 avg_r=+2.4705 buffer=200000 updates=98812 loss=8.454373260498047 q_mean=4.149905223846435 f/c/r=0.02/0.38/0.60 hands/s=241
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep400000.pt
+[TRAIN][ep=401000] eps=0.100 avg_r=+2.6330 buffer=200000 updates=99062 loss=8.545568343162536 q_mean=4.143024711608887 f/c/r=0.03/0.40/0.57 hands/s=488
+[TRAIN][ep=402000] eps=0.100 avg_r=+2.7815 buffer=200000 updates=99312 loss=8.18312433052063 q_mean=4.299800532341004 f/c/r=0.02/0.38/0.60 hands/s=480
+[TRAIN][ep=403000] eps=0.100 avg_r=+2.7430 buffer=200000 updates=99562 loss=8.131227926254272 q_mean=4.351800951957703 f/c/r=0.02/0.38/0.60 hands/s=524
+[TRAIN][ep=404000] eps=0.100 avg_r=+2.5920 buffer=200000 updates=99812 loss=8.277070578575135 q_mean=4.325108152389526 f/c/r=0.02/0.39/0.59 hands/s=525
+[TRAIN][ep=405000] eps=0.100 avg_r=+2.4270 buffer=200000 updates=100062 loss=8.434612421035766 q_mean=4.364788073539734 f/c/r=0.03/0.38/0.59 hands/s=528
+[TRAIN][ep=406000] eps=0.100 avg_r=+2.3205 buffer=200000 updates=100312 loss=8.849029876708984 q_mean=4.399031691551208 f/c/r=0.02/0.39/0.59 hands/s=540
+[TRAIN][ep=407000] eps=0.100 avg_r=+2.7675 buffer=200000 updates=100562 loss=8.182728907585144 q_mean=4.382822529792786 f/c/r=0.02/0.41/0.57 hands/s=539
+[TRAIN][ep=408000] eps=0.100 avg_r=+2.8290 buffer=200000 updates=100812 loss=8.35463048839569 q_mean=4.415732115745544 f/c/r=0.02/0.40/0.58 hands/s=516
+[TRAIN][ep=409000] eps=0.100 avg_r=+2.3975 buffer=200000 updates=101062 loss=8.01940079689026 q_mean=4.397374610900879 f/c/r=0.02/0.40/0.58 hands/s=530
+[EVAL][ep=410000] opponent=random mean=+3.3338 unit/hand var=33.6872 win_rate=0.923
+[TRAIN][ep=410000] eps=0.100 avg_r=+2.7045 buffer=200000 updates=101312 loss=8.554689240455627 q_mean=4.339286141395569 f/c/r=0.03/0.41/0.57 hands/s=270
+[TRAIN][ep=411000] eps=0.100 avg_r=+2.9025 buffer=200000 updates=101562 loss=8.305429639816284 q_mean=4.353277453422546 f/c/r=0.02/0.39/0.59 hands/s=507
+[TRAIN][ep=412000] eps=0.100 avg_r=+2.5775 buffer=200000 updates=101812 loss=8.188133380889893 q_mean=4.384048390388489 f/c/r=0.02/0.37/0.60 hands/s=532
+[TRAIN][ep=413000] eps=0.100 avg_r=+2.3785 buffer=200000 updates=102062 loss=8.165159764289855 q_mean=4.326173976898193 f/c/r=0.02/0.39/0.59 hands/s=508
+[TRAIN][ep=414000] eps=0.100 avg_r=+2.1880 buffer=200000 updates=102312 loss=8.294148409843444 q_mean=4.208336687088012 f/c/r=0.02/0.39/0.59 hands/s=557
+[TRAIN][ep=415000] eps=0.100 avg_r=+2.7200 buffer=200000 updates=102562 loss=8.703544113159179 q_mean=4.181633686065674 f/c/r=0.02/0.38/0.60 hands/s=524
+[TRAIN][ep=416000] eps=0.100 avg_r=+2.4890 buffer=200000 updates=102812 loss=8.209602789878845 q_mean=4.228711857795715 f/c/r=0.03/0.38/0.59 hands/s=566
+[TRAIN][ep=417000] eps=0.100 avg_r=+2.6995 buffer=200000 updates=103062 loss=8.186296955108643 q_mean=4.239786505699158 f/c/r=0.02/0.38/0.60 hands/s=512
+[TRAIN][ep=418000] eps=0.100 avg_r=+2.6900 buffer=200000 updates=103312 loss=8.145993017196655 q_mean=4.352417452812195 f/c/r=0.03/0.39/0.58 hands/s=534
+[TRAIN][ep=419000] eps=0.100 avg_r=+2.6040 buffer=200000 updates=103562 loss=8.192615038871764 q_mean=4.336385188102722 f/c/r=0.03/0.37/0.60 hands/s=513
+[EVAL][ep=420000] opponent=random mean=+3.1782 unit/hand var=37.0134 win_rate=0.916
+[TRAIN][ep=420000] eps=0.100 avg_r=+2.7345 buffer=200000 updates=103812 loss=8.151925240516663 q_mean=4.346182282447815 f/c/r=0.02/0.36/0.62 hands/s=278
+[TRAIN][ep=421000] eps=0.100 avg_r=+2.6020 buffer=200000 updates=104062 loss=8.091024280548096 q_mean=4.292686741828918 f/c/r=0.02/0.38/0.60 hands/s=475
+[TRAIN][ep=422000] eps=0.100 avg_r=+2.6990 buffer=200000 updates=104312 loss=8.33277461051941 q_mean=4.338866627693176 f/c/r=0.02/0.39/0.59 hands/s=525
+[TRAIN][ep=423000] eps=0.100 avg_r=+2.7100 buffer=200000 updates=104562 loss=8.24922587966919 q_mean=4.321849006652832 f/c/r=0.02/0.40/0.58 hands/s=526
+[TRAIN][ep=424000] eps=0.100 avg_r=+2.5600 buffer=200000 updates=104812 loss=8.732690495491028 q_mean=4.271058362007141 f/c/r=0.02/0.39/0.59 hands/s=517
+[TRAIN][ep=425000] eps=0.100 avg_r=+2.8460 buffer=200000 updates=105062 loss=8.274735908508301 q_mean=4.32159860420227 f/c/r=0.02/0.40/0.57 hands/s=504
+[TRAIN][ep=426000] eps=0.100 avg_r=+2.8210 buffer=200000 updates=105312 loss=8.279211304664612 q_mean=4.40544409275055 f/c/r=0.02/0.36/0.61 hands/s=483
+[TRAIN][ep=427000] eps=0.100 avg_r=+2.6800 buffer=200000 updates=105562 loss=8.350648788452148 q_mean=4.3566192445755005 f/c/r=0.02/0.37/0.61 hands/s=503
+[TRAIN][ep=428000] eps=0.100 avg_r=+2.8170 buffer=200000 updates=105812 loss=8.194039122581483 q_mean=4.4376780786514285 f/c/r=0.02/0.37/0.61 hands/s=450
+[TRAIN][ep=429000] eps=0.100 avg_r=+2.5965 buffer=200000 updates=106062 loss=7.476232728004455 q_mean=4.476401005744934 f/c/r=0.03/0.36/0.61 hands/s=566
+[EVAL][ep=430000] opponent=random mean=+3.1172 unit/hand var=32.6539 win_rate=0.929
+[TRAIN][ep=430000] eps=0.100 avg_r=+2.6835 buffer=200000 updates=106312 loss=8.230000518798828 q_mean=4.499144920349121 f/c/r=0.02/0.39/0.59 hands/s=279
+[TRAIN][ep=431000] eps=0.100 avg_r=+2.7020 buffer=200000 updates=106562 loss=8.168606689453124 q_mean=4.521965356826782 f/c/r=0.02/0.38/0.60 hands/s=438
+[TRAIN][ep=432000] eps=0.100 avg_r=+2.6665 buffer=200000 updates=106812 loss=8.175794367790223 q_mean=4.4945337038040165 f/c/r=0.02/0.38/0.60 hands/s=534
+[TRAIN][ep=433000] eps=0.100 avg_r=+2.3695 buffer=200000 updates=107062 loss=8.145838318824769 q_mean=4.5103364791870115 f/c/r=0.03/0.39/0.58 hands/s=529
+[TRAIN][ep=434000] eps=0.100 avg_r=+2.6760 buffer=200000 updates=107312 loss=8.152397897720338 q_mean=4.589720128059387 f/c/r=0.02/0.37/0.61 hands/s=525
+[TRAIN][ep=435000] eps=0.100 avg_r=+2.5910 buffer=200000 updates=107562 loss=8.092721691131592 q_mean=4.591020542144776 f/c/r=0.03/0.37/0.60 hands/s=531
+[TRAIN][ep=436000] eps=0.100 avg_r=+2.8525 buffer=200000 updates=107812 loss=8.464076383590697 q_mean=4.623139976501465 f/c/r=0.02/0.39/0.59 hands/s=538
+[TRAIN][ep=437000] eps=0.100 avg_r=+2.5225 buffer=200000 updates=108062 loss=8.43662450313568 q_mean=4.505922962188721 f/c/r=0.02/0.38/0.60 hands/s=522
+[TRAIN][ep=438000] eps=0.100 avg_r=+3.1920 buffer=200000 updates=108312 loss=8.836786390304566 q_mean=4.513501939773559 f/c/r=0.02/0.37/0.60 hands/s=544
+[TRAIN][ep=439000] eps=0.100 avg_r=+2.7740 buffer=200000 updates=108562 loss=8.230697086334228 q_mean=4.559687440872192 f/c/r=0.02/0.39/0.60 hands/s=542
+[EVAL][ep=440000] opponent=random mean=+3.3117 unit/hand var=32.2477 win_rate=0.933
+[TRAIN][ep=440000] eps=0.100 avg_r=+2.8840 buffer=200000 updates=108812 loss=8.403449117660523 q_mean=4.564353992462158 f/c/r=0.02/0.38/0.60 hands/s=269
+[TRAIN][ep=441000] eps=0.100 avg_r=+3.2110 buffer=200000 updates=109062 loss=8.876876008033753 q_mean=4.5236080493927 f/c/r=0.02/0.38/0.60 hands/s=484
+[TRAIN][ep=442000] eps=0.100 avg_r=+2.6765 buffer=200000 updates=109312 loss=8.623814797401428 q_mean=4.552097846984863 f/c/r=0.02/0.41/0.57 hands/s=495
+[TRAIN][ep=443000] eps=0.100 avg_r=+2.5290 buffer=200000 updates=109562 loss=8.32652398777008 q_mean=4.543520867347717 f/c/r=0.02/0.41/0.56 hands/s=372
+[TRAIN][ep=444000] eps=0.100 avg_r=+2.4205 buffer=200000 updates=109812 loss=8.8314046459198 q_mean=4.5351907215118406 f/c/r=0.02/0.40/0.58 hands/s=446
+[TRAIN][ep=445000] eps=0.100 avg_r=+2.8220 buffer=200000 updates=110062 loss=8.69388566493988 q_mean=4.5000171995162965 f/c/r=0.02/0.40/0.58 hands/s=483
+[TRAIN][ep=446000] eps=0.100 avg_r=+2.6710 buffer=200000 updates=110312 loss=8.285034778594971 q_mean=4.46376733493805 f/c/r=0.02/0.40/0.58 hands/s=520
+[TRAIN][ep=447000] eps=0.100 avg_r=+2.4415 buffer=200000 updates=110562 loss=8.63532146167755 q_mean=4.455935793876648 f/c/r=0.03/0.39/0.58 hands/s=500
+[TRAIN][ep=448000] eps=0.100 avg_r=+2.5200 buffer=200000 updates=110812 loss=8.522315264701843 q_mean=4.517824469566345 f/c/r=0.03/0.38/0.59 hands/s=551
+[TRAIN][ep=449000] eps=0.100 avg_r=+3.1110 buffer=200000 updates=111062 loss=8.600479189872742 q_mean=4.50053279209137 f/c/r=0.02/0.37/0.61 hands/s=557
+[EVAL][ep=450000] opponent=random mean=+3.2620 unit/hand var=34.0569 win_rate=0.924
+[TRAIN][ep=450000] eps=0.100 avg_r=+3.0555 buffer=200000 updates=111312 loss=8.490770490646362 q_mean=4.481052289009094 f/c/r=0.02/0.38/0.60 hands/s=262
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep450000.pt
+[TRAIN][ep=451000] eps=0.100 avg_r=+2.5465 buffer=200000 updates=111562 loss=8.329568554878234 q_mean=4.444695966720581 f/c/r=0.02/0.37/0.61 hands/s=496
+[TRAIN][ep=452000] eps=0.100 avg_r=+2.6145 buffer=200000 updates=111812 loss=8.222896211624146 q_mean=4.453055377960205 f/c/r=0.03/0.39/0.58 hands/s=516
+[TRAIN][ep=453000] eps=0.100 avg_r=+2.7655 buffer=200000 updates=112062 loss=8.492964992523193 q_mean=4.435748825073242 f/c/r=0.02/0.38/0.59 hands/s=498
+[TRAIN][ep=454000] eps=0.100 avg_r=+2.6450 buffer=200000 updates=112312 loss=8.302962943077087 q_mean=4.3261962385177615 f/c/r=0.02/0.35/0.62 hands/s=488
+[TRAIN][ep=455000] eps=0.100 avg_r=+2.4555 buffer=200000 updates=112562 loss=8.365135639190674 q_mean=4.337887749671936 f/c/r=0.02/0.38/0.60 hands/s=511
+[TRAIN][ep=456000] eps=0.100 avg_r=+2.5725 buffer=200000 updates=112812 loss=8.436998995780945 q_mean=4.342155164718628 f/c/r=0.02/0.36/0.62 hands/s=519
+[TRAIN][ep=457000] eps=0.100 avg_r=+2.9315 buffer=200000 updates=113062 loss=8.571149662017822 q_mean=4.327144898414612 f/c/r=0.02/0.37/0.60 hands/s=534
+[TRAIN][ep=459000] eps=0.100 avg_r=+2.4470 buffer=200000 updates=113562 loss=8.232897183418274 q_mean=4.320025708198547 f/c/r=0.02/0.36/0.61 hands/s=547
+[EVAL][ep=460000] opponent=random mean=+3.1850 unit/hand var=36.4620 win_rate=0.921
+[TRAIN][ep=460000] eps=0.100 avg_r=+2.3575 buffer=200000 updates=113812 loss=8.24272359085083 q_mean=4.271825445175171 f/c/r=0.02/0.38/0.60 hands/s=270
+[TRAIN][ep=461000] eps=0.100 avg_r=+2.5700 buffer=200000 updates=114062 loss=8.306087110519409 q_mean=4.264468301773071 f/c/r=0.02/0.36/0.62 hands/s=495
+[TRAIN][ep=462000] eps=0.100 avg_r=+2.5175 buffer=200000 updates=114312 loss=8.541119636535644 q_mean=4.192405221939087 f/c/r=0.02/0.37/0.61 hands/s=563
+[TRAIN][ep=463000] eps=0.100 avg_r=+2.5555 buffer=200000 updates=114562 loss=8.69749931049347 q_mean=4.199855804443359 f/c/r=0.02/0.38/0.60 hands/s=520
+[TRAIN][ep=464000] eps=0.100 avg_r=+2.5190 buffer=200000 updates=114812 loss=8.297443600654603 q_mean=4.234334254264832 f/c/r=0.02/0.38/0.59 hands/s=540
+[TRAIN][ep=465000] eps=0.100 avg_r=+2.5740 buffer=200000 updates=115062 loss=8.427316736221313 q_mean=4.196788906097412 f/c/r=0.02/0.39/0.58 hands/s=480
+[TRAIN][ep=466000] eps=0.100 avg_r=+2.6205 buffer=200000 updates=115312 loss=8.648736445426941 q_mean=4.230784194946289 f/c/r=0.02/0.38/0.60 hands/s=411
+[TRAIN][ep=467000] eps=0.100 avg_r=+2.4720 buffer=200000 updates=115562 loss=8.405613140106201 q_mean=4.24224578666687 f/c/r=0.03/0.38/0.59 hands/s=419
+[TRAIN][ep=468000] eps=0.100 avg_r=+2.7470 buffer=200000 updates=115812 loss=8.382563908576966 q_mean=4.251826210975647 f/c/r=0.02/0.36/0.61 hands/s=536
+[TRAIN][ep=469000] eps=0.100 avg_r=+2.9005 buffer=200000 updates=116062 loss=8.131546008110046 q_mean=4.250518074035645 f/c/r=0.02/0.38/0.60 hands/s=554
+[EVAL][ep=470000] opponent=random mean=+3.3415 unit/hand var=31.1954 win_rate=0.939
+[TRAIN][ep=470000] eps=0.100 avg_r=+2.8525 buffer=200000 updates=116312 loss=8.458345588684082 q_mean=4.33189845085144 f/c/r=0.02/0.36/0.62 hands/s=241
+[TRAIN][ep=471000] eps=0.100 avg_r=+2.3205 buffer=200000 updates=116562 loss=8.40130253124237 q_mean=4.318894894599914 f/c/r=0.02/0.38/0.60 hands/s=508
+[TRAIN][ep=472000] eps=0.100 avg_r=+2.8570 buffer=200000 updates=116812 loss=8.294834272384644 q_mean=4.310797048568726 f/c/r=0.02/0.35/0.63 hands/s=540
+[TRAIN][ep=473000] eps=0.100 avg_r=+2.4560 buffer=200000 updates=117062 loss=8.22964476966858 q_mean=4.359588819503784 f/c/r=0.02/0.37/0.61 hands/s=515
+[TRAIN][ep=474000] eps=0.100 avg_r=+2.5810 buffer=200000 updates=117312 loss=7.9930196352005005 q_mean=4.390549621582031 f/c/r=0.02/0.38/0.60 hands/s=557
+[TRAIN][ep=475000] eps=0.100 avg_r=+2.7395 buffer=200000 updates=117562 loss=8.493022680282593 q_mean=4.342922187805176 f/c/r=0.02/0.36/0.62 hands/s=480
+[TRAIN][ep=476000] eps=0.100 avg_r=+2.9550 buffer=200000 updates=117812 loss=8.270032842636109 q_mean=4.366770005226135 f/c/r=0.02/0.37/0.61 hands/s=568
+[TRAIN][ep=477000] eps=0.100 avg_r=+2.5135 buffer=200000 updates=118062 loss=8.167772610664368 q_mean=4.4129926252365115 f/c/r=0.02/0.38/0.59 hands/s=532
+[TRAIN][ep=478000] eps=0.100 avg_r=+2.5540 buffer=200000 updates=118312 loss=8.744657272338868 q_mean=4.52987659740448 f/c/r=0.02/0.38/0.60 hands/s=559
+[TRAIN][ep=479000] eps=0.100 avg_r=+2.4740 buffer=200000 updates=118562 loss=8.31370594215393 q_mean=4.5157412261962895 f/c/r=0.03/0.38/0.60 hands/s=525
+[EVAL][ep=480000] opponent=random mean=+3.3495 unit/hand var=33.9171 win_rate=0.929
+[TRAIN][ep=480000] eps=0.100 avg_r=+2.5780 buffer=200000 updates=118812 loss=8.486742316246033 q_mean=4.534802297592163 f/c/r=0.02/0.38/0.59 hands/s=281
+[TRAIN][ep=481000] eps=0.100 avg_r=+2.8495 buffer=200000 updates=119062 loss=8.261790713310242 q_mean=4.510887952804565 f/c/r=0.02/0.38/0.60 hands/s=496
+[TRAIN][ep=482000] eps=0.100 avg_r=+2.6780 buffer=200000 updates=119312 loss=8.684896724700927 q_mean=4.439174550056458 f/c/r=0.02/0.38/0.60 hands/s=550
+[TRAIN][ep=483000] eps=0.100 avg_r=+2.3690 buffer=200000 updates=119562 loss=8.745108728408814 q_mean=4.446930959701538 f/c/r=0.03/0.39/0.58 hands/s=564
+[TRAIN][ep=484000] eps=0.100 avg_r=+2.4670 buffer=200000 updates=119812 loss=7.63177233505249 q_mean=4.4102984867095945 f/c/r=0.02/0.39/0.59 hands/s=551
+[TRAIN][ep=485000] eps=0.100 avg_r=+2.5560 buffer=200000 updates=120062 loss=8.775993372917176 q_mean=4.421923202514648 f/c/r=0.03/0.36/0.61 hands/s=552
+[TRAIN][ep=486000] eps=0.100 avg_r=+2.7785 buffer=200000 updates=120312 loss=8.65116690826416 q_mean=4.469106683731079 f/c/r=0.02/0.37/0.60 hands/s=529
+[TRAIN][ep=487000] eps=0.100 avg_r=+2.5825 buffer=200000 updates=120562 loss=8.87922913837433 q_mean=4.503988048553467 f/c/r=0.02/0.38/0.60 hands/s=556
+[TRAIN][ep=488000] eps=0.100 avg_r=+2.4975 buffer=200000 updates=120812 loss=8.38621771812439 q_mean=4.446636693954468 f/c/r=0.02/0.36/0.62 hands/s=500
+[TRAIN][ep=489000] eps=0.100 avg_r=+2.4515 buffer=200000 updates=121062 loss=8.656141746520996 q_mean=4.482143731117248 f/c/r=0.02/0.37/0.61 hands/s=567
+[EVAL][ep=490000] opponent=random mean=+3.1683 unit/hand var=32.6466 win_rate=0.930
+[TRAIN][ep=490000] eps=0.100 avg_r=+2.5150 buffer=200000 updates=121312 loss=8.40047350215912 q_mean=4.51174596786499 f/c/r=0.02/0.37/0.61 hands/s=274
+[TRAIN][ep=491000] eps=0.100 avg_r=+2.6370 buffer=200000 updates=121562 loss=8.53396808052063 q_mean=4.547744861602784 f/c/r=0.02/0.35/0.62 hands/s=487
+[TRAIN][ep=492000] eps=0.100 avg_r=+2.7335 buffer=200000 updates=121812 loss=8.330284478187561 q_mean=4.556597500801087 f/c/r=0.02/0.35/0.62 hands/s=524
+[TRAIN][ep=493000] eps=0.100 avg_r=+3.0130 buffer=200000 updates=122062 loss=8.519138549804687 q_mean=4.541985542297363 f/c/r=0.02/0.38/0.61 hands/s=549
+[TRAIN][ep=494000] eps=0.100 avg_r=+2.8375 buffer=200000 updates=122312 loss=8.291498723983764 q_mean=4.450866024971008 f/c/r=0.02/0.35/0.63 hands/s=553
+[TRAIN][ep=495000] eps=0.100 avg_r=+2.6960 buffer=200000 updates=122562 loss=8.32278967666626 q_mean=4.517190812110901 f/c/r=0.03/0.33/0.64 hands/s=584
+[TRAIN][ep=496000] eps=0.100 avg_r=+2.5865 buffer=200000 updates=122812 loss=8.541489393234253 q_mean=4.457302858352661 f/c/r=0.02/0.36/0.62 hands/s=524
+[TRAIN][ep=497000] eps=0.100 avg_r=+2.7100 buffer=200000 updates=123062 loss=8.613521121025085 q_mean=4.507551221847534 f/c/r=0.02/0.37/0.61 hands/s=566
+[TRAIN][ep=498000] eps=0.100 avg_r=+2.4440 buffer=200000 updates=123312 loss=8.45574836063385 q_mean=4.500223752975464 f/c/r=0.02/0.35/0.62 hands/s=516
+[TRAIN][ep=499000] eps=0.100 avg_r=+2.6240 buffer=200000 updates=123562 loss=8.665765439987183 q_mean=4.542906944274902 f/c/r=0.02/0.37/0.61 hands/s=556
+[EVAL][ep=500000] opponent=random mean=+3.3990 unit/hand var=33.4988 win_rate=0.935
+[TRAIN][ep=500000] eps=0.100 avg_r=+2.8655 buffer=200000 updates=123812 loss=8.545289955139161 q_mean=4.536281579971313 f/c/r=0.02/0.34/0.63 hands/s=265
+[CKPT] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\checkpoints\qnet_ep500000.pt
+[DONE] saved D:\OneDrive\文档\Course\IntPython\pokerbot-final-project\runs\limit_holdem_20261110_184645\train_random\qnet_final.pt

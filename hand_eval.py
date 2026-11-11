@@ -4,7 +4,6 @@ evaluate_holdem(cards): Evaluate the best five-card hand from the available
     cards. Return a tuple that can be compared directly:
     (hand category, ranks used to break ties...).
     Larger tuples represent stronger hands. Equal tuples mean a tie.
-    This function is not implemented yet.
 
 evaluate_leduc(hole, board): A pair with the board beats an unpaired hand.
     Otherwise, compare the players' hole card ranks.
@@ -35,8 +34,59 @@ def _straight_high(rank_set):
 
 
 def evaluate_holdem(cards):
-    # TODO
-    pass
+    ranks = [card_rank(c) for c in cards]
+
+    # Flush and straight flush
+    flush = None
+    suit_counts = Counter(card_suit(c) for c in cards)
+    for suit, cnt in suit_counts.items():
+        if cnt >= 5:
+            suited_ranks = sorted((card_rank(c) for c in cards if card_suit(c) == suit), reverse=True)
+            sf_high = _straight_high(set(suited_ranks))
+            if sf_high >= 0:
+                return (STRAIGHT_FLUSH, sf_high)
+            flush = (FLUSH,) + tuple(suited_ranks[:5])
+
+    # Group the cards by rank.
+    counts = Counter(ranks)
+    quads = sorted((r for r, c in counts.items() if c == 4), reverse=True)
+    trips = sorted((r for r, c in counts.items() if c == 3), reverse=True)
+    pairs = sorted((r for r, c in counts.items() if c == 2), reverse=True)
+
+    def kickers(exclude, n):
+        """The n highest ranks that are not in exclude."""
+        return tuple(sorted((r for r in ranks if r not in exclude), reverse=True)[:n])
+
+    if quads:
+        q = quads[0]
+        return (QUADS, q) + kickers({q}, 1)
+
+    if trips and (len(trips) >= 2 or pairs):
+        t = trips[0]
+        # A second set of trips can also be used as the pair.
+        p = max(trips[1:] + pairs)
+        return (FULL_HOUSE, t, p)
+
+    if flush is not None:
+        return flush
+
+    st_high = _straight_high(set(ranks))
+    if st_high >= 0:
+        return (STRAIGHT, st_high)
+
+    if trips:
+        t = trips[0]
+        return (TRIPS, t) + kickers({t}, 2)
+
+    if len(pairs) >= 2:
+        p1, p2 = pairs[0], pairs[1]
+        return (TWO_PAIR, p1, p2) + kickers({p1, p2}, 1)
+
+    if pairs:
+        p = pairs[0]
+        return (PAIR, p) + kickers({p}, 3)
+
+    return (HIGH_CARD,) + kickers(set(), 5)
 
 
 def evaluate_leduc(hole, board):
