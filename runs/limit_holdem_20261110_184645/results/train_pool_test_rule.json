@@ -1,0 +1,1023 @@
+{
+  "summary": {
+    "game": "limit_holdem",
+    "a": "runs/limit_holdem_20261110_184645/train_pool/qnet_final.pt",
+    "b": "rule",
+    "seed": 2026,
+    "time_sec": 5.6177356243133545,
+    "timestamp": "2026-11-10 19:37:07"
+  },
+  "stats": {
+    "hands": 10000,
+    "mean": -0.0263,
+    "variance": 11.42475831,
+    "win_rate": 0.7462,
+    "action_freq": {
+      "fold": 0.05094106922623197,
+      "call": 0.5533272561531449,
+      "raise": 0.3957316746206231
+    },
+    "hands_log": [
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "9d7s",
+          "8s8c"
+        ],
+        "board": "7h5d6cAc4d",
+        "betting": "crc/crc/crc/rc",
+        "contrib": [
+          14,
+          14
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -14,
+          "1": 14
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "TcTh",
+          "9cJd"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "4c8h",
+          "8s9s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          1,
+          2
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -1,
+          "1": 1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Ad7d",
+          "AsKd"
+        ],
+        "board": "7h2hJh",
+        "betting": "rrrc/rf",
+        "contrib": [
+          10,
+          8
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 8,
+          "1": -8
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "Ks2h",
+          "7c8h"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "AcQd",
+          "6s5s"
+        ],
+        "board": "Jh6cJs7cAs",
+        "betting": "crc/crrrrc/crc/rrrrc",
+        "contrib": [
+          32,
+          32
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 32,
+          "1": -32
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "6c2c",
+          "Th8s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          1,
+          2
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -1,
+          "1": 1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "7h4d",
+          "JsAd"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          2,
+          4
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -2,
+          "1": 2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "KcKs",
+          "Ac5d"
+        ],
+        "board": "8h9h8c",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "8h9d",
+          "6d5h"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "9h5s",
+          "5hTc"
+        ],
+        "board": "6s7c7d",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "QcJs",
+          "AdKd"
+        ],
+        "board": "2c9cTcAh4d",
+        "betting": "rrrc/cc/cc/rc",
+        "contrib": [
+          12,
+          12
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -12,
+          "1": 12
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "8hJd",
+          "QdQc"
+        ],
+        "board": "5s9cKdKs",
+        "betting": "crc/crc/rf",
+        "contrib": [
+          6,
+          10
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -6,
+          "1": 6
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Kd3c",
+          "Tc3s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "2s4s",
+          "5c6c"
+        ],
+        "board": "5s5dTd",
+        "betting": "cc/rf",
+        "contrib": [
+          2,
+          4
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -2,
+          "1": 2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "7sAd",
+          "7d5h"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "4h4s",
+          "3cQh"
+        ],
+        "board": "8c5dTs",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "2s6s",
+          "7s4s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "7s6d",
+          "4dAc"
+        ],
+        "board": "2hQhJc7h5d",
+        "betting": "rc/cc/cc/cc",
+        "contrib": [
+          4,
+          4
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 4,
+          "1": -4
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "KsKh",
+          "4h2c"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "4hQs",
+          "5s3c"
+        ],
+        "board": "Jc4d3dAs8s",
+        "betting": "cc/crc/crc/cc",
+        "contrib": [
+          8,
+          8
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 8,
+          "1": -8
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Qs5s",
+          "6dTd"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "KhTh",
+          "4sJc"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "7d2s",
+          "Kd8c"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "2h2c",
+          "As3d"
+        ],
+        "board": "5h6s2s",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Qc3c",
+          "2sQs"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "4dAs",
+          "3d8s"
+        ],
+        "board": "Ks2s2h",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "6dJh",
+          "Ah4h"
+        ],
+        "board": "6s7s4s7dTs",
+        "betting": "crc/rc/crc/crc",
+        "contrib": [
+          14,
+          14
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 14,
+          "1": -14
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "7c3d",
+          "AdAh"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          1,
+          2
+        ],
+        "folded": 0,
+        "showdown": false,
+        "reward": {
+          "0": -1,
+          "1": 1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Kd6s",
+          "7s7c"
+        ],
+        "board": "8dAcTs5hTd",
+        "betting": "rc/cc/cc/rrc",
+        "contrib": [
+          12,
+          12
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -12,
+          "1": 12
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "JcQc",
+          "Kh3c"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Ah3s",
+          "Tc8s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "Qs7s",
+          "9h8d"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "6h8s",
+          "2cQs"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "2sJd",
+          "Js2h"
+        ],
+        "board": "Ad5sQd",
+        "betting": "cc/crf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "JhAs",
+          "4cAh"
+        ],
+        "board": "Ts7d9d",
+        "betting": "crc/rf",
+        "contrib": [
+          6,
+          4
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 4,
+          "1": -4
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "8d3d",
+          "3s8h"
+        ],
+        "board": "7h6d4s5dAh",
+        "betting": "cc/cc/rrrc/rc",
+        "contrib": [
+          18,
+          18
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "7h7d",
+          "Jh3d"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "Qd4s",
+          "8cQc"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "9h7s",
+          "8s6s"
+        ],
+        "board": "7cAdKs3c",
+        "betting": "cc/cc/rf",
+        "contrib": [
+          6,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "As4s",
+          "9sQd"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Kc5d",
+          "6c8s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "6s5h",
+          "6hKh"
+        ],
+        "board": "KcTc2hQd9c",
+        "betting": "cc/crc/crc/cc",
+        "contrib": [
+          8,
+          8
+        ],
+        "folded": null,
+        "showdown": true,
+        "reward": {
+          "0": -8,
+          "1": 8
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "Tc7c",
+          "2s4s"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "8h7h",
+          "4c6s"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "6h8d",
+          "Ks3h"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "6s7s",
+          "4cJd"
+        ],
+        "board": "",
+        "betting": "rf",
+        "contrib": [
+          4,
+          2
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 2,
+          "1": -2
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "7dAh",
+          "8h7c"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 0,
+        "hole_cards": [
+          "Kh8c",
+          "AcKs"
+        ],
+        "board": "3s9c6h",
+        "betting": "rrrc/crf",
+        "contrib": [
+          10,
+          8
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 8,
+          "1": -8
+        }
+      },
+      {
+        "game": "limit_holdem",
+        "button": 1,
+        "hole_cards": [
+          "6c3h",
+          "7dJd"
+        ],
+        "board": "",
+        "betting": "f",
+        "contrib": [
+          2,
+          1
+        ],
+        "folded": 1,
+        "showdown": false,
+        "reward": {
+          "0": 1,
+          "1": -1
+        }
+      }
+    ]
+  }
+}

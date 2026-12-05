@@ -89,7 +89,7 @@ class DQNBot(BaseBot):
 
     def get_best_action(self):
         q = self.q_values()
-        q[~self.get_legal_mask()] = -np.inf #never select all the illegal actions
+        q[~self.get_legal_mask()] = -np.inf # never select all the illegal actions
         return int(np.argmax(q))
 
 
