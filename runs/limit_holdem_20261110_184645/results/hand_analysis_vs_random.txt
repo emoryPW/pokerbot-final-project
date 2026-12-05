@@ -1,0 +1,56 @@
+
+=== runs/limit_holdem_20261110_184645/train_random/qnet_final.pt vs random (2000 hands) ===
+Actions by hand strength:
+  weak   ( 3760 decisions): fold=0.00 call=0.37 raise=0.63
+  medium ( 1727 decisions): fold=0.00 call=0.35 raise=0.65
+  strong (  865 decisions): fold=0.00 call=0.26 raise=0.74
+Folds when facing a bet: 0.00
+Hands with a weak-hand raise (possible bluff): 1143 (0.57 of hands), mean result +3.55
+Where the chips come from:
+  showdown          286 hands, mean +1.11, total +318.0
+  agent folded        6 hands, mean -9.33, total -56.0
+  opponent folded  1708 hands, mean +3.81, total +6500.5
+  Bluff example: agent TcTh vs 9cJd, board 2hAcAs2s, betting cc/crrc/rf, result +3
+  Bluff example: agent Ks2h vs 7c8h, board ThJs7d, betting crc/rrf, result +3
+
+=== runs/limit_holdem_20261110_184645/train_rule/qnet_final.pt vs random (2000 hands) ===
+Actions by hand strength:
+  weak   ( 2684 decisions): fold=0.16 call=0.27 raise=0.58
+  medium ( 1208 decisions): fold=0.16 call=0.29 raise=0.54
+  strong (  524 decisions): fold=0.13 call=0.39 raise=0.48
+Folds when facing a bet: 0.24
+Hands with a weak-hand raise (possible bluff): 1144 (0.57 of hands), mean result -0.30
+Where the chips come from:
+  showdown          174 hands, mean +1.44, total +251.0
+  agent folded      685 hands, mean -3.04, total -2079.0
+  opponent folded  1141 hands, mean +1.46, total +1670.0
+  Bluff example: agent 9d7s vs 8s8c, board 7h5d6c, betting rrrc/rf, result -4
+  Bluff example: agent 4c8h vs 8s9s, board 7cAc8c, betting rc/rf, result -2
+
+=== runs/limit_holdem_20261110_184645/train_self/qnet_final.pt vs random (2000 hands) ===
+Actions by hand strength:
+  weak   ( 3362 decisions): fold=0.14 call=0.63 raise=0.23
+  medium ( 1624 decisions): fold=0.03 call=0.47 raise=0.50
+  strong (  785 decisions): fold=0.03 call=0.49 raise=0.48
+Folds when facing a bet: 0.16
+Hands with a weak-hand raise (possible bluff): 533 (0.27 of hands), mean result +1.11
+Where the chips come from:
+  showdown          454 hands, mean +1.15, total +521.0
+  agent folded      549 hands, mean -1.85, total -1013.0
+  opponent folded   997 hands, mean +2.05, total +2046.5
+  Bluff example: agent AcQd vs 6s5s, board Jh6cJs7cAs, betting cc/cc/crrrc/rrc, result +11
+  Bluff example: agent 7h4d vs JsAd, board 5d6s6c6dJh, betting cc/cc/rrrrc/crc, result -11
+
+=== runs/limit_holdem_20261110_184645/train_pool/qnet_final.pt vs random (2000 hands) ===
+Actions by hand strength:
+  weak   ( 3215 decisions): fold=0.13 call=0.62 raise=0.25
+  medium ( 1462 decisions): fold=0.02 call=0.48 raise=0.49
+  strong (  757 decisions): fold=0.02 call=0.52 raise=0.47
+Folds when facing a bet: 0.14
+Hands with a weak-hand raise (possible bluff): 589 (0.29 of hands), mean result +1.14
+Where the chips come from:
+  showdown          549 hands, mean +0.69, total +379.0
+  agent folded      462 hands, mean -1.25, total -575.5
+  opponent folded   989 hands, mean +1.91, total +1891.5
+  Bluff example: agent Ks2h vs 7c8h, board -, betting rf, result +1
+  Bluff example: agent 8h9d vs 6d5h, board 9cTc8d8s2c, betting crc/rc/rc/rf, result +5
